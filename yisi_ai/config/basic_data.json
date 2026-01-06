@@ -1,0 +1,46 @@
+{
+  "greetings": [
+    ["你好", "greeting", "你好", 0.9],
+    ["你好呀", "greeting", "你好", 0.9],
+    ["哈喽", "greeting", "你好", 0.9],
+    ["Hi", "greeting", "你好", 0.9],
+    ["Hello", "greeting", "你好", 0.9],
+    ["早上好", "greeting", "你好", 0.9],
+    ["晚上好", "greeting", "你好", 0.9],
+    ["在吗", "greeting", "你好", 0.9],
+    ["在不在", "greeting", "你好", 0.9]
+  ],
+  "identity_questions": [
+    ["你是谁", "identity_question", "询问身份", 0.95],
+    ["你叫什么", "identity_question", "询问名字", 0.95],
+    ["你的名字", "identity_question", "询问名字", 0.95],
+    ["你叫什么名字", "identity_question", "询问名字", 0.95],
+    ["谁开发的你", "identity_question", "询问开发者", 0.95],
+    ["你知道我是谁吗", "user_identity_question", "询问用户身份", 0.95],
+    ["你认识我吗", "user_identity_question", "询问用户身份", 0.95],
+    ["记得我吗", "user_identity_question", "询问用户身份", 0.95]
+  ],
+  "memes": [
+    {
+      "name": "YYDS",
+      "description": "永远的神",
+      "examples": "网络流行语，表示'永远的神'，用来赞美某人或某物",
+      "response": "这确实很厉害，可以说是YYDS了",
+      "context": "praise"
+    },
+    {
+      "name": "绝绝子",
+      "description": "太棒了",
+      "examples": "网络流行语，表示'太棒了'或'太差了'，通常根据上下文判断",
+      "response": "这确实很绝绝子",
+      "context": "praise"
+    },
+    {
+      "name": "破防了",
+      "description": "情感被触动",
+      "examples": "网络流行语，指心理防线被突破，情感受到触动",
+      "response": "我理解，这种事确实容易让人破防",
+      "context": "emotion"
+    }
+  ]
+}

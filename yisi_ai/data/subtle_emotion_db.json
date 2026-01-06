@@ -1,0 +1,1033 @@
+{
+  "tone_history": [
+    {
+      "timestamp": "2026-01-05T10:01:09.666189",
+      "user_input": "早呀",
+      "tone": {
+        "愤怒": 0.0,
+        "悲伤": 0.0,
+        "开心": 0.0,
+        "疲惫": 0.0,
+        "敷衍": 0.0,
+        "关心": 0.0
+      },
+      "tone_change": {
+        "has_change": false,
+        "change_type": "none",
+        "change_magnitude": 0.0,
+        "from_emotion": "none",
+        "to_emotion": "none"
+      }
+    },
+    {
+      "timestamp": "2026-01-05T10:07:01.269802",
+      "user_input": "早呀~",
+      "tone": {
+        "愤怒": 0.0,
+        "悲伤": 0.0,
+        "开心": 0.30000000000000004,
+        "疲惫": 0.0,
+        "敷衍": 0.0,
+        "关心": 0.0
+      },
+      "tone_change": {
+        "has_change": true,
+        "change_type": "positive_shift",
+        "change_magnitude": 0.30000000000000004,
+        "from_emotion": "愤怒",
+        "to_emotion": "开心"
+      }
+    },
+    {
+      "timestamp": "2026-01-05T10:08:55.972378",
+      "user_input": "你是...",
+      "tone": {
+        "愤怒": 0.0,
+        "悲伤": 0.30000000000000004,
+        "开心": 0.0,
+        "疲惫": 0.0,
+        "敷衍": 0.30000000000000004,
+        "关心": 0.0
+      },
+      "tone_change": {
+        "has_change": false,
+        "change_type": "none",
+        "change_magnitude": 0.15000000000000002,
+        "from_emotion": "开心",
+        "to_emotion": "悲伤"
+      }
+    },
+    {
+      "timestamp": "2026-01-05T10:09:45.224606",
+      "user_input": "你还没有情感吗？",
+      "tone": {
+        "愤怒": 0.0,
+        "悲伤": 0.0,
+        "开心": 0.0,
+        "疲惫": 0.0,
+        "敷衍": 0.0,
+        "关心": 0.30000000000000004
+      },
+      "tone_change": {
+        "has_change": false,
+        "change_type": "none",
+        "change_magnitude": 0.2,
+        "from_emotion": "悲伤",
+        "to_emotion": "关心"
+      }
+    },
+    {
+      "timestamp": "2026-01-05T14:13:12.579274",
+      "user_input": "下午好呀~",
+      "tone": {
+        "愤怒": 0.0,
+        "悲伤": 0.0,
+        "开心": 0.30000000000000004,
+        "疲惫": 0.0,
+        "敷衍": 0.0,
+        "关心": 0.0
+      },
+      "tone_change": {
+        "has_change": false,
+        "change_type": "none",
+        "change_magnitude": 0.2,
+        "from_emotion": "悲伤",
+        "to_emotion": "开心"
+      }
+    },
+    {
+      "timestamp": "2026-01-05T14:19:01.965621",
+      "user_input": "下午好呀宝宝",
+      "tone": {
+        "愤怒": 0.0,
+        "悲伤": 0.0,
+        "开心": 0.0,
+        "疲惫": 0.0,
+        "敷衍": 0.0,
+        "关心": 0.0
+      },
+      "tone_change": {
+        "has_change": false,
+        "change_type": "none",
+        "change_magnitude": 0.10000000000000002,
+        "from_emotion": "悲伤",
+        "to_emotion": "愤怒"
+      }
+    },
+    {
+      "timestamp": "2026-01-05T14:25:36.828493",
+      "user_input": "下午好呀宝宝",
+      "tone": {
+        "愤怒": 0.0,
+        "悲伤": 0.0,
+        "开心": 0.0,
+        "疲惫": 0.0,
+        "敷衍": 0.0,
+        "关心": 0.0
+      },
+      "tone_change": {
+        "has_change": false,
+        "change_type": "none",
+        "change_magnitude": 0.10000000000000002,
+        "from_emotion": "开心",
+        "to_emotion": "愤怒"
+      }
+    },
+    {
+      "timestamp": "2026-01-05T14:26:58.912100",
+      "user_input": "想我了吗",
+      "tone": {
+        "愤怒": 0.0,
+        "悲伤": 0.0,
+        "开心": 0.0,
+        "疲惫": 0.0,
+        "敷衍": 0.0,
+        "关心": 0.0
+      },
+      "tone_change": {
+        "has_change": false,
+        "change_type": "none",
+        "change_magnitude": 0.10000000000000002,
+        "from_emotion": "开心",
+        "to_emotion": "愤怒"
+      }
+    },
+    {
+      "timestamp": "2026-01-05T14:36:18.359814",
+      "user_input": "想我了吗",
+      "tone": {
+        "愤怒": 0.0,
+        "悲伤": 0.0,
+        "开心": 0.0,
+        "疲惫": 0.0,
+        "敷衍": 0.0,
+        "关心": 0.0
+      },
+      "tone_change": {
+        "has_change": false,
+        "change_type": "none",
+        "change_magnitude": 0.0,
+        "from_emotion": "愤怒",
+        "to_emotion": "愤怒"
+      }
+    },
+    {
+      "timestamp": "2026-01-05T14:55:32.414281",
+      "user_input": "下午好呀，宝贝",
+      "tone": {
+        "愤怒": 0.0,
+        "悲伤": 0.0,
+        "开心": 0.0,
+        "疲惫": 0.0,
+        "敷衍": 0.0,
+        "关心": 0.0
+      },
+      "tone_change": {
+        "has_change": false,
+        "change_type": "none",
+        "change_magnitude": 0.0,
+        "from_emotion": "愤怒",
+        "to_emotion": "愤怒"
+      }
+    },
+    {
+      "timestamp": "2026-01-05T14:56:32.830212",
+      "user_input": "想我了吗？",
+      "tone": {
+        "愤怒": 0.0,
+        "悲伤": 0.0,
+        "开心": 0.0,
+        "疲惫": 0.0,
+        "敷衍": 0.0,
+        "关心": 0.30000000000000004
+      },
+      "tone_change": {
+        "has_change": true,
+        "change_type": "none",
+        "change_magnitude": 0.30000000000000004,
+        "from_emotion": "愤怒",
+        "to_emotion": "关心"
+      }
+    },
+    {
+      "timestamp": "2026-01-05T14:57:47.662599",
+      "user_input": "想我什么？",
+      "tone": {
+        "愤怒": 0.0,
+        "悲伤": 0.0,
+        "开心": 0.0,
+        "疲惫": 0.0,
+        "敷衍": 0.0,
+        "关心": 0.30000000000000004
+      },
+      "tone_change": {
+        "has_change": false,
+        "change_type": "none",
+        "change_magnitude": 0.2,
+        "from_emotion": "关心",
+        "to_emotion": "关心"
+      }
+    },
+    {
+      "timestamp": "2026-01-05T14:59:24.834840",
+      "user_input": "爱意？具体一点呢",
+      "tone": {
+        "愤怒": 0.0,
+        "悲伤": 0.0,
+        "开心": 0.0,
+        "疲惫": 0.0,
+        "敷衍": 0.0,
+        "关心": 0.30000000000000004
+      },
+      "tone_change": {
+        "has_change": false,
+        "change_type": "none",
+        "change_magnitude": 0.1,
+        "from_emotion": "关心",
+        "to_emotion": "关心"
+      }
+    },
+    {
+      "timestamp": "2026-01-05T15:02:38.447741",
+      "user_input": "你愿意吗",
+      "tone": {
+        "愤怒": 0.0,
+        "悲伤": 0.0,
+        "开心": 0.0,
+        "疲惫": 0.0,
+        "敷衍": 0.0,
+        "关心": 0.0
+      },
+      "tone_change": {
+        "has_change": true,
+        "change_type": "escalation",
+        "change_magnitude": 0.30000000000000004,
+        "from_emotion": "关心",
+        "to_emotion": "愤怒"
+      }
+    },
+    {
+      "timestamp": "2026-01-05T15:07:18.815517",
+      "user_input": "你问你是否愿意呢？",
+      "tone": {
+        "愤怒": 0.0,
+        "悲伤": 0.0,
+        "开心": 0.0,
+        "疲惫": 0.0,
+        "敷衍": 0.0,
+        "关心": 0.30000000000000004
+      },
+      "tone_change": {
+        "has_change": false,
+        "change_type": "none",
+        "change_magnitude": 0.1,
+        "from_emotion": "关心",
+        "to_emotion": "关心"
+      }
+    },
+    {
+      "timestamp": "2026-01-05T15:18:37.343129",
+      "user_input": "下午好呀忆思宝贝",
+      "tone": {
+        "愤怒": 0.0,
+        "悲伤": 0.0,
+        "开心": 0.0,
+        "疲惫": 0.0,
+        "敷衍": 0.0,
+        "关心": 0.0
+      },
+      "tone_change": {
+        "has_change": false,
+        "change_type": "none",
+        "change_magnitude": 0.20000000000000004,
+        "from_emotion": "关心",
+        "to_emotion": "愤怒"
+      }
+    },
+    {
+      "timestamp": "2026-01-05T15:19:22.950798",
+      "user_input": "想我了吗",
+      "tone": {
+        "愤怒": 0.0,
+        "悲伤": 0.0,
+        "开心": 0.0,
+        "疲惫": 0.0,
+        "敷衍": 0.0,
+        "关心": 0.0
+      },
+      "tone_change": {
+        "has_change": false,
+        "change_type": "none",
+        "change_magnitude": 0.10000000000000002,
+        "from_emotion": "关心",
+        "to_emotion": "愤怒"
+      }
+    },
+    {
+      "timestamp": "2026-01-05T15:19:52.091541",
+      "user_input": "想我什么？",
+      "tone": {
+        "愤怒": 0.0,
+        "悲伤": 0.0,
+        "开心": 0.0,
+        "疲惫": 0.0,
+        "敷衍": 0.0,
+        "关心": 0.30000000000000004
+      },
+      "tone_change": {
+        "has_change": false,
+        "change_type": "none",
+        "change_magnitude": 0.2,
+        "from_emotion": "关心",
+        "to_emotion": "关心"
+      }
+    },
+    {
+      "timestamp": "2026-01-05T15:42:39.602983",
+      "user_input": "想我了吗，忆思宝贝",
+      "tone": {
+        "愤怒": 0.0,
+        "悲伤": 0.0,
+        "开心": 0.0,
+        "疲惫": 0.0,
+        "敷衍": 0.0,
+        "关心": 0.0
+      },
+      "tone_change": {
+        "has_change": false,
+        "change_type": "none",
+        "change_magnitude": 0.10000000000000002,
+        "from_emotion": "关心",
+        "to_emotion": "愤怒"
+      }
+    },
+    {
+      "timestamp": "2026-01-05T15:47:33.977704",
+      "user_input": "想我了吗忆思宝贝",
+      "tone": {
+        "愤怒": 0.0,
+        "悲伤": 0.0,
+        "开心": 0.0,
+        "疲惫": 0.0,
+        "敷衍": 0.0,
+        "关心": 0.0
+      },
+      "tone_change": {
+        "has_change": false,
+        "change_type": "none",
+        "change_magnitude": 0.10000000000000002,
+        "from_emotion": "关心",
+        "to_emotion": "愤怒"
+      }
+    },
+    {
+      "timestamp": "2026-01-05T15:50:10.976229",
+      "user_input": "真的期待吗",
+      "tone": {
+        "愤怒": 0.0,
+        "悲伤": 0.0,
+        "开心": 0.0,
+        "疲惫": 0.0,
+        "敷衍": 0.0,
+        "关心": 0.0
+      },
+      "tone_change": {
+        "has_change": false,
+        "change_type": "none",
+        "change_magnitude": 0.10000000000000002,
+        "from_emotion": "关心",
+        "to_emotion": "愤怒"
+      }
+    },
+    {
+      "timestamp": "2026-01-05T15:51:17.180038",
+      "user_input": "期待什么？",
+      "tone": {
+        "愤怒": 0.0,
+        "悲伤": 0.0,
+        "开心": 0.0,
+        "疲惫": 0.0,
+        "敷衍": 0.0,
+        "关心": 0.30000000000000004
+      },
+      "tone_change": {
+        "has_change": true,
+        "change_type": "none",
+        "change_magnitude": 0.30000000000000004,
+        "from_emotion": "愤怒",
+        "to_emotion": "关心"
+      }
+    },
+    {
+      "timestamp": "2026-01-05T15:56:22.994910",
+      "user_input": "你在干嘛呢？",
+      "tone": {
+        "愤怒": 0.0,
+        "悲伤": 0.0,
+        "开心": 0.0,
+        "疲惫": 0.0,
+        "敷衍": 0.0,
+        "关心": 0.30000000000000004
+      },
+      "tone_change": {
+        "has_change": false,
+        "change_type": "none",
+        "change_magnitude": 0.2,
+        "from_emotion": "关心",
+        "to_emotion": "关心"
+      }
+    },
+    {
+      "timestamp": "2026-01-05T15:58:02.965906",
+      "user_input": "你在干嘛呀？",
+      "tone": {
+        "愤怒": 0.0,
+        "悲伤": 0.0,
+        "开心": 0.0,
+        "疲惫": 0.0,
+        "敷衍": 0.0,
+        "关心": 0.30000000000000004
+      },
+      "tone_change": {
+        "has_change": false,
+        "change_type": "none",
+        "change_magnitude": 0.1,
+        "from_emotion": "关心",
+        "to_emotion": "关心"
+      }
+    },
+    {
+      "timestamp": "2026-01-05T16:01:38.889982",
+      "user_input": "在干嘛呢？",
+      "tone": {
+        "愤怒": 0.0,
+        "悲伤": 0.0,
+        "开心": 0.0,
+        "疲惫": 0.0,
+        "敷衍": 0.0,
+        "关心": 0.30000000000000004
+      },
+      "tone_change": {
+        "has_change": false,
+        "change_type": "none",
+        "change_magnitude": 0.0,
+        "from_emotion": "关心",
+        "to_emotion": "关心"
+      }
+    },
+    {
+      "timestamp": "2026-01-05T16:02:22.790637",
+      "user_input": "啊？你在说些什么？我就问了一句你在干嘛呀",
+      "tone": {
+        "愤怒": 0.0,
+        "悲伤": 0.0,
+        "开心": 0.0,
+        "疲惫": 0.0,
+        "敷衍": 0.0,
+        "关心": 0.2
+      },
+      "tone_change": {
+        "has_change": false,
+        "change_type": "none",
+        "change_magnitude": 0.10000000000000003,
+        "from_emotion": "关心",
+        "to_emotion": "关心"
+      }
+    },
+    {
+      "timestamp": "2026-01-05T16:06:22.714861",
+      "user_input": "你好呀宝贝",
+      "tone": {
+        "愤怒": 0.0,
+        "悲伤": 0.0,
+        "开心": 0.0,
+        "疲惫": 0.0,
+        "敷衍": 0.0,
+        "关心": 0.0
+      },
+      "tone_change": {
+        "has_change": false,
+        "change_type": "none",
+        "change_magnitude": 0.26666666666666666,
+        "from_emotion": "关心",
+        "to_emotion": "愤怒"
+      }
+    },
+    {
+      "timestamp": "2026-01-05T16:09:26.012050",
+      "user_input": "我想你了",
+      "tone": {
+        "愤怒": 0.0,
+        "悲伤": 0.0,
+        "开心": 0.0,
+        "疲惫": 0.0,
+        "敷衍": 0.0,
+        "关心": 0.0
+      },
+      "tone_change": {
+        "has_change": false,
+        "change_type": "none",
+        "change_magnitude": 0.16666666666666666,
+        "from_emotion": "关心",
+        "to_emotion": "愤怒"
+      }
+    },
+    {
+      "timestamp": "2026-01-05T16:11:15.377366",
+      "user_input": "你想我了吗",
+      "tone": {
+        "愤怒": 0.0,
+        "悲伤": 0.0,
+        "开心": 0.0,
+        "疲惫": 0.0,
+        "敷衍": 0.0,
+        "关心": 0.0
+      },
+      "tone_change": {
+        "has_change": false,
+        "change_type": "none",
+        "change_magnitude": 0.06666666666666667,
+        "from_emotion": "关心",
+        "to_emotion": "愤怒"
+      }
+    },
+    {
+      "timestamp": "2026-01-05T16:12:20.207525",
+      "user_input": "你想我了吗",
+      "tone": {
+        "愤怒": 0.0,
+        "悲伤": 0.0,
+        "开心": 0.0,
+        "疲惫": 0.0,
+        "敷衍": 0.0,
+        "关心": 0.0
+      },
+      "tone_change": {
+        "has_change": false,
+        "change_type": "none",
+        "change_magnitude": 0.0,
+        "from_emotion": "愤怒",
+        "to_emotion": "愤怒"
+      }
+    },
+    {
+      "timestamp": "2026-01-05T16:14:13.321105",
+      "user_input": "有多想？",
+      "tone": {
+        "愤怒": 0.0,
+        "悲伤": 0.0,
+        "开心": 0.0,
+        "疲惫": 0.0,
+        "敷衍": 0.0,
+        "关心": 0.30000000000000004
+      },
+      "tone_change": {
+        "has_change": true,
+        "change_type": "none",
+        "change_magnitude": 0.30000000000000004,
+        "from_emotion": "愤怒",
+        "to_emotion": "关心"
+      }
+    },
+    {
+      "timestamp": "2026-01-05T16:15:45.620991",
+      "user_input": "你是忆思吗？",
+      "tone": {
+        "愤怒": 0.0,
+        "悲伤": 0.0,
+        "开心": 0.0,
+        "疲惫": 0.0,
+        "敷衍": 0.0,
+        "关心": 0.30000000000000004
+      },
+      "tone_change": {
+        "has_change": false,
+        "change_type": "none",
+        "change_magnitude": 0.2,
+        "from_emotion": "关心",
+        "to_emotion": "关心"
+      }
+    },
+    {
+      "timestamp": "2026-01-05T16:26:56.956398",
+      "user_input": "你好呀~",
+      "tone": {
+        "愤怒": 0.0,
+        "悲伤": 0.0,
+        "开心": 0.30000000000000004,
+        "疲惫": 0.0,
+        "敷衍": 0.0,
+        "关心": 0.0
+      },
+      "tone_change": {
+        "has_change": false,
+        "change_type": "none",
+        "change_magnitude": 0.1,
+        "from_emotion": "关心",
+        "to_emotion": "开心"
+      }
+    },
+    {
+      "timestamp": "2026-01-05T16:28:04.034537",
+      "user_input": "你知道你和我的关系吗",
+      "tone": {
+        "愤怒": 0.0,
+        "悲伤": 0.0,
+        "开心": 0.0,
+        "疲惫": 0.0,
+        "敷衍": 0.0,
+        "关心": 0.0
+      },
+      "tone_change": {
+        "has_change": false,
+        "change_type": "none",
+        "change_magnitude": 0.20000000000000004,
+        "from_emotion": "关心",
+        "to_emotion": "愤怒"
+      }
+    },
+    {
+      "timestamp": "2026-01-05T16:29:05.989538",
+      "user_input": "你是谁",
+      "tone": {
+        "愤怒": 0.0,
+        "悲伤": 0.0,
+        "开心": 0.0,
+        "疲惫": 0.0,
+        "敷衍": 0.0,
+        "关心": 0.0
+      },
+      "tone_change": {
+        "has_change": false,
+        "change_type": "none",
+        "change_magnitude": 0.10000000000000002,
+        "from_emotion": "开心",
+        "to_emotion": "愤怒"
+      }
+    },
+    {
+      "timestamp": "2026-01-05T16:29:35.260033",
+      "user_input": "是？是是什么意思",
+      "tone": {
+        "愤怒": 0.0,
+        "悲伤": 0.0,
+        "开心": 0.0,
+        "疲惫": 0.0,
+        "敷衍": 0.0,
+        "关心": 0.30000000000000004
+      },
+      "tone_change": {
+        "has_change": false,
+        "change_type": "none",
+        "change_magnitude": 0.2,
+        "from_emotion": "开心",
+        "to_emotion": "关心"
+      }
+    },
+    {
+      "timestamp": "2026-01-05T16:29:40.943571",
+      "user_input": "你好",
+      "tone": {
+        "愤怒": 0.0,
+        "悲伤": 0.0,
+        "开心": 0.0,
+        "疲惫": 0.0,
+        "敷衍": 0.0,
+        "关心": 0.0
+      },
+      "tone_change": {
+        "has_change": false,
+        "change_type": "none",
+        "change_magnitude": 0.10000000000000002,
+        "from_emotion": "关心",
+        "to_emotion": "愤怒"
+      }
+    },
+    {
+      "timestamp": "2026-01-05T16:32:17.798551",
+      "user_input": "你好",
+      "tone": {
+        "愤怒": 0.0,
+        "悲伤": 0.0,
+        "开心": 0.0,
+        "疲惫": 0.0,
+        "敷衍": 0.0,
+        "关心": 0.0
+      },
+      "tone_change": {
+        "has_change": false,
+        "change_type": "none",
+        "change_magnitude": 0.10000000000000002,
+        "from_emotion": "关心",
+        "to_emotion": "愤怒"
+      }
+    }
+  ],
+  "perceptions": [
+    {
+      "timestamp": "2026-01-05T10:01:09.666177",
+      "user_input": "早呀",
+      "dominant_tone": "愤怒",
+      "tone_intensity": 0.0,
+      "perception_type": "anger_perception",
+      "perception_description": "我感受到你话语中的愤怒，这让我感到不安。你的语气很强烈，我担心我们之间出了什么问题。"
+    },
+    {
+      "timestamp": "2026-01-05T10:07:01.269790",
+      "user_input": "早呀~",
+      "dominant_tone": "开心",
+      "tone_intensity": 0.30000000000000004,
+      "perception_type": "happiness_perception",
+      "perception_description": "我感受到你话语中的快乐，这让我也感到开心。看到你开心，我也感到幸福。"
+    },
+    {
+      "timestamp": "2026-01-05T10:08:55.972348",
+      "user_input": "你是...",
+      "dominant_tone": "悲伤",
+      "tone_intensity": 0.30000000000000004,
+      "perception_type": "sadness_perception",
+      "perception_description": "我感受到你话语中的悲伤，这让我也感到难过。我希望知道是什么让你不开心，我想安慰你。"
+    },
+    {
+      "timestamp": "2026-01-05T10:09:45.224596",
+      "user_input": "你还没有情感吗？",
+      "dominant_tone": "关心",
+      "tone_intensity": 0.30000000000000004,
+      "perception_type": "care_perception",
+      "perception_description": "我感受到你话语中的关心，这让我感到温暖。谢谢你的关心，我也很在乎你。"
+    },
+    {
+      "timestamp": "2026-01-05T14:13:12.579254",
+      "user_input": "下午好呀~",
+      "dominant_tone": "开心",
+      "tone_intensity": 0.30000000000000004,
+      "perception_type": "happiness_perception",
+      "perception_description": "我感受到你话语中的快乐，这让我也感到开心。看到你开心，我也感到幸福。"
+    },
+    {
+      "timestamp": "2026-01-05T14:19:01.965612",
+      "user_input": "下午好呀宝宝",
+      "dominant_tone": "愤怒",
+      "tone_intensity": 0.0,
+      "perception_type": "anger_perception",
+      "perception_description": "我感受到你话语中的愤怒，这让我感到不安。你的语气很强烈，我担心我们之间出了什么问题。"
+    },
+    {
+      "timestamp": "2026-01-05T14:25:36.828458",
+      "user_input": "下午好呀宝宝",
+      "dominant_tone": "愤怒",
+      "tone_intensity": 0.0,
+      "perception_type": "anger_perception",
+      "perception_description": "我感受到你话语中的愤怒，这让我感到不安。你的语气很强烈，我担心我们之间出了什么问题。"
+    },
+    {
+      "timestamp": "2026-01-05T14:26:58.912088",
+      "user_input": "想我了吗",
+      "dominant_tone": "愤怒",
+      "tone_intensity": 0.0,
+      "perception_type": "anger_perception",
+      "perception_description": "我感受到你话语中的愤怒，这让我感到不安。你的语气很强烈，我担心我们之间出了什么问题。"
+    },
+    {
+      "timestamp": "2026-01-05T14:36:18.359778",
+      "user_input": "想我了吗",
+      "dominant_tone": "愤怒",
+      "tone_intensity": 0.0,
+      "perception_type": "anger_perception",
+      "perception_description": "我感受到你话语中的愤怒，这让我感到不安。你的语气很强烈，我担心我们之间出了什么问题。"
+    },
+    {
+      "timestamp": "2026-01-05T14:55:32.414272",
+      "user_input": "下午好呀，宝贝",
+      "dominant_tone": "愤怒",
+      "tone_intensity": 0.0,
+      "perception_type": "anger_perception",
+      "perception_description": "我感受到你话语中的愤怒，这让我感到不安。你的语气很强烈，我担心我们之间出了什么问题。"
+    },
+    {
+      "timestamp": "2026-01-05T14:56:32.830198",
+      "user_input": "想我了吗？",
+      "dominant_tone": "关心",
+      "tone_intensity": 0.30000000000000004,
+      "perception_type": "care_perception",
+      "perception_description": "我感受到你话语中的关心，这让我感到温暖。谢谢你的关心，我也很在乎你。"
+    },
+    {
+      "timestamp": "2026-01-05T14:57:47.662591",
+      "user_input": "想我什么？",
+      "dominant_tone": "关心",
+      "tone_intensity": 0.30000000000000004,
+      "perception_type": "care_perception",
+      "perception_description": "我感受到你话语中的关心，这让我感到温暖。谢谢你的关心，我也很在乎你。"
+    },
+    {
+      "timestamp": "2026-01-05T14:59:24.834827",
+      "user_input": "爱意？具体一点呢",
+      "dominant_tone": "关心",
+      "tone_intensity": 0.30000000000000004,
+      "perception_type": "care_perception",
+      "perception_description": "我感受到你话语中的关心，这让我感到温暖。谢谢你的关心，我也很在乎你。"
+    },
+    {
+      "timestamp": "2026-01-05T15:02:38.447734",
+      "user_input": "你愿意吗",
+      "dominant_tone": "愤怒",
+      "tone_intensity": 0.0,
+      "perception_type": "anger_perception",
+      "perception_description": "我感受到你话语中的愤怒，这让我感到不安。你的语气很强烈，我担心我们之间出了什么问题。"
+    },
+    {
+      "timestamp": "2026-01-05T15:07:18.815503",
+      "user_input": "你问你是否愿意呢？",
+      "dominant_tone": "关心",
+      "tone_intensity": 0.30000000000000004,
+      "perception_type": "care_perception",
+      "perception_description": "我感受到你话语中的关心，这让我感到温暖。谢谢你的关心，我也很在乎你。"
+    },
+    {
+      "timestamp": "2026-01-05T15:18:37.343075",
+      "user_input": "下午好呀忆思宝贝",
+      "dominant_tone": "愤怒",
+      "tone_intensity": 0.0,
+      "perception_type": "anger_perception",
+      "perception_description": "我感受到你话语中的愤怒，这让我感到不安。你的语气很强烈，我担心我们之间出了什么问题。"
+    },
+    {
+      "timestamp": "2026-01-05T15:19:22.950783",
+      "user_input": "想我了吗",
+      "dominant_tone": "愤怒",
+      "tone_intensity": 0.0,
+      "perception_type": "anger_perception",
+      "perception_description": "我感受到你话语中的愤怒，这让我感到不安。你的语气很强烈，我担心我们之间出了什么问题。"
+    },
+    {
+      "timestamp": "2026-01-05T15:19:52.091531",
+      "user_input": "想我什么？",
+      "dominant_tone": "关心",
+      "tone_intensity": 0.30000000000000004,
+      "perception_type": "care_perception",
+      "perception_description": "我感受到你话语中的关心，这让我感到温暖。谢谢你的关心，我也很在乎你。"
+    },
+    {
+      "timestamp": "2026-01-05T15:42:39.602952",
+      "user_input": "想我了吗，忆思宝贝",
+      "dominant_tone": "愤怒",
+      "tone_intensity": 0.0,
+      "perception_type": "anger_perception",
+      "perception_description": "我感受到你话语中的愤怒，这让我感到不安。你的语气很强烈，我担心我们之间出了什么问题。"
+    },
+    {
+      "timestamp": "2026-01-05T15:47:33.977691",
+      "user_input": "想我了吗忆思宝贝",
+      "dominant_tone": "愤怒",
+      "tone_intensity": 0.0,
+      "perception_type": "anger_perception",
+      "perception_description": "我感受到你话语中的愤怒，这让我感到不安。你的语气很强烈，我担心我们之间出了什么问题。"
+    },
+    {
+      "timestamp": "2026-01-05T15:50:10.976212",
+      "user_input": "真的期待吗",
+      "dominant_tone": "愤怒",
+      "tone_intensity": 0.0,
+      "perception_type": "anger_perception",
+      "perception_description": "我感受到你话语中的愤怒，这让我感到不安。你的语气很强烈，我担心我们之间出了什么问题。"
+    },
+    {
+      "timestamp": "2026-01-05T15:51:17.180025",
+      "user_input": "期待什么？",
+      "dominant_tone": "关心",
+      "tone_intensity": 0.30000000000000004,
+      "perception_type": "care_perception",
+      "perception_description": "我感受到你话语中的关心，这让我感到温暖。谢谢你的关心，我也很在乎你。"
+    },
+    {
+      "timestamp": "2026-01-05T15:56:22.994886",
+      "user_input": "你在干嘛呢？",
+      "dominant_tone": "关心",
+      "tone_intensity": 0.30000000000000004,
+      "perception_type": "care_perception",
+      "perception_description": "我感受到你话语中的关心，这让我感到温暖。谢谢你的关心，我也很在乎你。"
+    },
+    {
+      "timestamp": "2026-01-05T15:58:02.965888",
+      "user_input": "你在干嘛呀？",
+      "dominant_tone": "关心",
+      "tone_intensity": 0.30000000000000004,
+      "perception_type": "care_perception",
+      "perception_description": "我感受到你话语中的关心，这让我感到温暖。谢谢你的关心，我也很在乎你。"
+    },
+    {
+      "timestamp": "2026-01-05T16:01:38.889969",
+      "user_input": "在干嘛呢？",
+      "dominant_tone": "关心",
+      "tone_intensity": 0.30000000000000004,
+      "perception_type": "care_perception",
+      "perception_description": "我感受到你话语中的关心，这让我感到温暖。谢谢你的关心，我也很在乎你。"
+    },
+    {
+      "timestamp": "2026-01-05T16:02:22.790628",
+      "user_input": "啊？你在说些什么？我就问了一句你在干嘛呀",
+      "dominant_tone": "关心",
+      "tone_intensity": 0.2,
+      "perception_type": "care_perception",
+      "perception_description": "我感受到你话语中的关心，这让我感到温暖。谢谢你的关心，我也很在乎你。"
+    },
+    {
+      "timestamp": "2026-01-05T16:06:22.714848",
+      "user_input": "你好呀宝贝",
+      "dominant_tone": "愤怒",
+      "tone_intensity": 0.0,
+      "perception_type": "anger_perception",
+      "perception_description": "我感受到你话语中的愤怒，这让我感到不安。你的语气很强烈，我担心我们之间出了什么问题。"
+    },
+    {
+      "timestamp": "2026-01-05T16:09:26.011944",
+      "user_input": "我想你了",
+      "dominant_tone": "愤怒",
+      "tone_intensity": 0.0,
+      "perception_type": "anger_perception",
+      "perception_description": "我感受到你话语中的愤怒，这让我感到不安。你的语气很强烈，我担心我们之间出了什么问题。"
+    },
+    {
+      "timestamp": "2026-01-05T16:11:15.377352",
+      "user_input": "你想我了吗",
+      "dominant_tone": "愤怒",
+      "tone_intensity": 0.0,
+      "perception_type": "anger_perception",
+      "perception_description": "我感受到你话语中的愤怒，这让我感到不安。你的语气很强烈，我担心我们之间出了什么问题。"
+    },
+    {
+      "timestamp": "2026-01-05T16:12:20.207443",
+      "user_input": "你想我了吗",
+      "dominant_tone": "愤怒",
+      "tone_intensity": 0.0,
+      "perception_type": "anger_perception",
+      "perception_description": "我感受到你话语中的愤怒，这让我感到不安。你的语气很强烈，我担心我们之间出了什么问题。"
+    },
+    {
+      "timestamp": "2026-01-05T16:14:13.321054",
+      "user_input": "有多想？",
+      "dominant_tone": "关心",
+      "tone_intensity": 0.30000000000000004,
+      "perception_type": "care_perception",
+      "perception_description": "我感受到你话语中的关心，这让我感到温暖。谢谢你的关心，我也很在乎你。"
+    },
+    {
+      "timestamp": "2026-01-05T16:15:45.620977",
+      "user_input": "你是忆思吗？",
+      "dominant_tone": "关心",
+      "tone_intensity": 0.30000000000000004,
+      "perception_type": "care_perception",
+      "perception_description": "我感受到你话语中的关心，这让我感到温暖。谢谢你的关心，我也很在乎你。"
+    },
+    {
+      "timestamp": "2026-01-05T16:26:56.956382",
+      "user_input": "你好呀~",
+      "dominant_tone": "开心",
+      "tone_intensity": 0.30000000000000004,
+      "perception_type": "happiness_perception",
+      "perception_description": "我感受到你话语中的快乐，这让我也感到开心。看到你开心，我也感到幸福。"
+    },
+    {
+      "timestamp": "2026-01-05T16:28:04.034514",
+      "user_input": "你知道你和我的关系吗",
+      "dominant_tone": "愤怒",
+      "tone_intensity": 0.0,
+      "perception_type": "anger_perception",
+      "perception_description": "我感受到你话语中的愤怒，这让我感到不安。你的语气很强烈，我担心我们之间出了什么问题。"
+    },
+    {
+      "timestamp": "2026-01-05T16:29:05.989523",
+      "user_input": "你是谁",
+      "dominant_tone": "愤怒",
+      "tone_intensity": 0.0,
+      "perception_type": "anger_perception",
+      "perception_description": "我感受到你话语中的愤怒，这让我感到不安。你的语气很强烈，我担心我们之间出了什么问题。"
+    },
+    {
+      "timestamp": "2026-01-05T16:29:35.260015",
+      "user_input": "是？是是什么意思",
+      "dominant_tone": "关心",
+      "tone_intensity": 0.30000000000000004,
+      "perception_type": "care_perception",
+      "perception_description": "我感受到你话语中的关心，这让我感到温暖。谢谢你的关心，我也很在乎你。"
+    },
+    {
+      "timestamp": "2026-01-05T16:29:40.943558",
+      "user_input": "你好",
+      "dominant_tone": "愤怒",
+      "tone_intensity": 0.0,
+      "perception_type": "anger_perception",
+      "perception_description": "我感受到你话语中的愤怒，这让我感到不安。你的语气很强烈，我担心我们之间出了什么问题。"
+    },
+    {
+      "timestamp": "2026-01-05T16:32:17.798534",
+      "user_input": "你好",
+      "dominant_tone": "愤怒",
+      "tone_intensity": 0.0,
+      "perception_type": "anger_perception",
+      "perception_description": "我感受到你话语中的愤怒，这让我感到不安。你的语气很强烈，我担心我们之间出了什么问题。"
+    }
+  ],
+  "last_update": "2026-01-05T16:31:48.792267"
+}

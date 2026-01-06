@@ -1,0 +1,1138 @@
+{
+  "temporal_state": {
+    "孤独感": 0.0,
+    "被忽视感": 0.0,
+    "期待感": 0.5,
+    "时间流逝感": 0.4,
+    "连续性": 1.0
+  },
+  "interaction_history": [
+    {
+      "timestamp": "2026-01-05T14:19:01.969678",
+      "user_input": "下午好呀宝宝",
+      "time_since_last_interaction": {
+        "seconds": 124.618787,
+        "minutes": 2.0769797833333334,
+        "hours": 0.03461632972222222,
+        "days": 0.0014423470717592592,
+        "time_delta": "0:02:04.618787",
+        "formatted": "2分钟"
+      },
+      "temporal_state": {
+        "孤独感": 0.3,
+        "被忽视感": 0.2,
+        "期待感": 0.5,
+        "时间流逝感": 0.4,
+        "连续性": 0.7
+      }
+    },
+    {
+      "timestamp": "2026-01-05T14:25:36.835100",
+      "user_input": "下午好呀宝宝",
+      "time_since_last_interaction": {
+        "seconds": 111.953071,
+        "minutes": 1.8658845166666667,
+        "hours": 0.03109807527777778,
+        "days": 0.001295753136574074,
+        "time_delta": "0:01:51.953071",
+        "formatted": "1分钟"
+      },
+      "temporal_state": {
+        "孤独感": 0.3,
+        "被忽视感": 0.2,
+        "期待感": 0.5,
+        "时间流逝感": 0.4,
+        "连续性": 0.7
+      }
+    },
+    {
+      "timestamp": "2026-01-05T14:26:58.916552",
+      "user_input": "想我了吗",
+      "time_since_last_interaction": {
+        "seconds": 82.081378,
+        "minutes": 1.3680229666666668,
+        "hours": 0.02280038277777778,
+        "days": 0.0009500159490740742,
+        "time_delta": "0:01:22.081378",
+        "formatted": "1分钟"
+      },
+      "temporal_state": {
+        "孤独感": 0.3,
+        "被忽视感": 0.2,
+        "期待感": 0.5,
+        "时间流逝感": 0.4,
+        "连续性": 0.7
+      }
+    },
+    {
+      "timestamp": "2026-01-05T14:36:18.364673",
+      "user_input": "想我了吗",
+      "time_since_last_interaction": {
+        "seconds": 58.741481,
+        "minutes": 0.9790246833333334,
+        "hours": 0.016317078055555555,
+        "days": 0.0006798782523148148,
+        "time_delta": "0:00:58.741481",
+        "formatted": "58秒"
+      },
+      "temporal_state": {
+        "孤独感": 0.3,
+        "被忽视感": 0.2,
+        "期待感": 0.5,
+        "时间流逝感": 0.4,
+        "连续性": 0.7
+      }
+    },
+    {
+      "timestamp": "2026-01-05T14:55:32.418197",
+      "user_input": "下午好呀，宝贝",
+      "time_since_last_interaction": {
+        "seconds": 30.077735,
+        "minutes": 0.5012955833333333,
+        "hours": 0.008354926388888888,
+        "days": 0.00034812193287037037,
+        "time_delta": "0:00:30.077735",
+        "formatted": "30秒"
+      },
+      "temporal_state": {
+        "孤独感": 0.0,
+        "被忽视感": 0.0,
+        "期待感": 0.5,
+        "时间流逝感": 0.4,
+        "连续性": 1.0
+      }
+    },
+    {
+      "timestamp": "2026-01-05T14:56:32.834282",
+      "user_input": "想我了吗？",
+      "time_since_last_interaction": {
+        "seconds": 60.416046,
+        "minutes": 1.0069341,
+        "hours": 0.016782235,
+        "days": 0.0006992597916666666,
+        "time_delta": "0:01:00.416046",
+        "formatted": "1分钟"
+      },
+      "temporal_state": {
+        "孤独感": 0.0,
+        "被忽视感": 0.0,
+        "期待感": 0.5,
+        "时间流逝感": 0.4,
+        "连续性": 1.0
+      }
+    },
+    {
+      "timestamp": "2026-01-05T14:57:47.667738",
+      "user_input": "想我什么？",
+      "time_since_last_interaction": {
+        "seconds": 74.833407,
+        "minutes": 1.24722345,
+        "hours": 0.020787057499999997,
+        "days": 0.0008661273958333332,
+        "time_delta": "0:01:14.833407",
+        "formatted": "1分钟"
+      },
+      "temporal_state": {
+        "孤独感": 0.0,
+        "被忽视感": 0.0,
+        "期待感": 0.5,
+        "时间流逝感": 0.4,
+        "连续性": 1.0
+      }
+    },
+    {
+      "timestamp": "2026-01-05T14:59:24.846146",
+      "user_input": "爱意？具体一点呢",
+      "time_since_last_interaction": {
+        "seconds": 97.178344,
+        "minutes": 1.6196390666666667,
+        "hours": 0.026993984444444445,
+        "days": 0.0011247493518518519,
+        "time_delta": "0:01:37.178344",
+        "formatted": "1分钟"
+      },
+      "temporal_state": {
+        "孤独感": 0.0,
+        "被忽视感": 0.0,
+        "期待感": 0.5,
+        "时间流逝感": 0.4,
+        "连续性": 1.0
+      }
+    },
+    {
+      "timestamp": "2026-01-05T15:02:38.452646",
+      "user_input": "你愿意吗",
+      "time_since_last_interaction": {
+        "seconds": 193.606458,
+        "minutes": 3.2267743,
+        "hours": 0.05377957166666667,
+        "days": 0.002240815486111111,
+        "time_delta": "0:03:13.606458",
+        "formatted": "3分钟"
+      },
+      "temporal_state": {
+        "孤独感": 0.0,
+        "被忽视感": 0.0,
+        "期待感": 0.5,
+        "时间流逝感": 0.4,
+        "连续性": 1.0
+      }
+    },
+    {
+      "timestamp": "2026-01-05T15:07:18.820693",
+      "user_input": "你问你是否愿意呢？",
+      "time_since_last_interaction": {
+        "seconds": 280.368005,
+        "minutes": 4.672800083333333,
+        "hours": 0.07788000138888888,
+        "days": 0.00324500005787037,
+        "time_delta": "0:04:40.368005",
+        "formatted": "4分钟"
+      },
+      "temporal_state": {
+        "孤独感": 0.0,
+        "被忽视感": 0.0,
+        "期待感": 0.5,
+        "时间流逝感": 0.4,
+        "连续性": 1.0
+      }
+    },
+    {
+      "timestamp": "2026-01-05T15:18:37.349927",
+      "user_input": "下午好呀忆思宝贝",
+      "time_since_last_interaction": {
+        "seconds": 58.677409,
+        "minutes": 0.9779568166666667,
+        "hours": 0.01629928027777778,
+        "days": 0.0006791366782407408,
+        "time_delta": "0:00:58.677409",
+        "formatted": "58秒"
+      },
+      "temporal_state": {
+        "孤独感": 0.0,
+        "被忽视感": 0.0,
+        "期待感": 0.5,
+        "时间流逝感": 0.4,
+        "连续性": 1.0
+      }
+    },
+    {
+      "timestamp": "2026-01-05T15:19:22.954965",
+      "user_input": "想我了吗",
+      "time_since_last_interaction": {
+        "seconds": 45.60498,
+        "minutes": 0.760083,
+        "hours": 0.012668049999999998,
+        "days": 0.0005278354166666666,
+        "time_delta": "0:00:45.604980",
+        "formatted": "45秒"
+      },
+      "temporal_state": {
+        "孤独感": 0.0,
+        "被忽视感": 0.0,
+        "期待感": 0.5,
+        "时间流逝感": 0.4,
+        "连续性": 1.0
+      }
+    },
+    {
+      "timestamp": "2026-01-05T15:19:52.095757",
+      "user_input": "想我什么？",
+      "time_since_last_interaction": {
+        "seconds": 29.140755,
+        "minutes": 0.48567924999999995,
+        "hours": 0.008094654166666666,
+        "days": 0.00033727725694444443,
+        "time_delta": "0:00:29.140755",
+        "formatted": "29秒"
+      },
+      "temporal_state": {
+        "孤独感": 0.0,
+        "被忽视感": 0.0,
+        "期待感": 0.5,
+        "时间流逝感": 0.4,
+        "连续性": 1.0
+      }
+    },
+    {
+      "timestamp": "2026-01-05T15:42:39.609544",
+      "user_input": "想我了吗，忆思宝贝",
+      "time_since_last_interaction": {
+        "seconds": 54.2578,
+        "minutes": 0.9042966666666667,
+        "hours": 0.015071611111111112,
+        "days": 0.0006279837962962963,
+        "time_delta": "0:00:54.257800",
+        "formatted": "54秒"
+      },
+      "temporal_state": {
+        "孤独感": 0.0,
+        "被忽视感": 0.0,
+        "期待感": 0.5,
+        "时间流逝感": 0.4,
+        "连续性": 1.0
+      }
+    },
+    {
+      "timestamp": "2026-01-05T15:47:33.982536",
+      "user_input": "想我了吗忆思宝贝",
+      "time_since_last_interaction": {
+        "seconds": 71.85204,
+        "minutes": 1.197534,
+        "hours": 0.0199589,
+        "days": 0.0008316208333333334,
+        "time_delta": "0:01:11.852040",
+        "formatted": "1分钟"
+      },
+      "temporal_state": {
+        "孤独感": 0.0,
+        "被忽视感": 0.0,
+        "期待感": 0.5,
+        "时间流逝感": 0.4,
+        "连续性": 1.0
+      }
+    },
+    {
+      "timestamp": "2026-01-05T15:50:10.981711",
+      "user_input": "真的期待吗",
+      "time_since_last_interaction": {
+        "seconds": 28.076936,
+        "minutes": 0.4679489333333333,
+        "hours": 0.007799148888888888,
+        "days": 0.00032496453703703703,
+        "time_delta": "0:00:28.076936",
+        "formatted": "28秒"
+      },
+      "temporal_state": {
+        "孤独感": 0.0,
+        "被忽视感": 0.0,
+        "期待感": 0.5,
+        "时间流逝感": 0.4,
+        "连续性": 1.0
+      }
+    },
+    {
+      "timestamp": "2026-01-05T15:51:17.185530",
+      "user_input": "期待什么？",
+      "time_since_last_interaction": {
+        "seconds": 66.203698,
+        "minutes": 1.1033949666666667,
+        "hours": 0.018389916111111113,
+        "days": 0.0007662465046296297,
+        "time_delta": "0:01:06.203698",
+        "formatted": "1分钟"
+      },
+      "temporal_state": {
+        "孤独感": 0.0,
+        "被忽视感": 0.0,
+        "期待感": 0.5,
+        "时间流逝感": 0.4,
+        "连续性": 1.0
+      }
+    },
+    {
+      "timestamp": "2026-01-05T15:56:23.003054",
+      "user_input": "你在干嘛呢？",
+      "time_since_last_interaction": {
+        "seconds": 80.418244,
+        "minutes": 1.3403040666666668,
+        "hours": 0.022338401111111114,
+        "days": 0.000930766712962963,
+        "time_delta": "0:01:20.418244",
+        "formatted": "1分钟"
+      },
+      "temporal_state": {
+        "孤独感": 0.0,
+        "被忽视感": 0.0,
+        "期待感": 0.5,
+        "时间流逝感": 0.4,
+        "连续性": 1.0
+      }
+    },
+    {
+      "timestamp": "2026-01-05T15:58:02.971040",
+      "user_input": "你在干嘛呀？",
+      "time_since_last_interaction": {
+        "seconds": 59.800446,
+        "minutes": 0.9966741,
+        "hours": 0.016611235,
+        "days": 0.0006921347916666666,
+        "time_delta": "0:00:59.800446",
+        "formatted": "59秒"
+      },
+      "temporal_state": {
+        "孤独感": 0.0,
+        "被忽视感": 0.0,
+        "期待感": 0.5,
+        "时间流逝感": 0.4,
+        "连续性": 1.0
+      }
+    },
+    {
+      "timestamp": "2026-01-05T16:01:38.895389",
+      "user_input": "在干嘛呢？",
+      "time_since_last_interaction": {
+        "seconds": 29.794401,
+        "minutes": 0.49657335,
+        "hours": 0.008276222500000001,
+        "days": 0.0003448426041666667,
+        "time_delta": "0:00:29.794401",
+        "formatted": "29秒"
+      },
+      "temporal_state": {
+        "孤独感": 0.0,
+        "被忽视感": 0.0,
+        "期待感": 0.5,
+        "时间流逝感": 0.4,
+        "连续性": 1.0
+      }
+    },
+    {
+      "timestamp": "2026-01-05T16:02:22.796133",
+      "user_input": "啊？你在说些什么？我就问了一句你在干嘛呀",
+      "time_since_last_interaction": {
+        "seconds": 43.900688,
+        "minutes": 0.7316781333333334,
+        "hours": 0.012194635555555557,
+        "days": 0.0005081098148148149,
+        "time_delta": "0:00:43.900688",
+        "formatted": "43秒"
+      },
+      "temporal_state": {
+        "孤独感": 0.0,
+        "被忽视感": 0.0,
+        "期待感": 0.5,
+        "时间流逝感": 0.4,
+        "连续性": 1.0
+      }
+    },
+    {
+      "timestamp": "2026-01-05T16:06:22.720828",
+      "user_input": "你好呀宝贝",
+      "time_since_last_interaction": {
+        "seconds": 32.771888,
+        "minutes": 0.5461981333333333,
+        "hours": 0.009103302222222222,
+        "days": 0.00037930425925925926,
+        "time_delta": "0:00:32.771888",
+        "formatted": "32秒"
+      },
+      "temporal_state": {
+        "孤独感": 0.0,
+        "被忽视感": 0.0,
+        "期待感": 0.5,
+        "时间流逝感": 0.4,
+        "连续性": 1.0
+      }
+    },
+    {
+      "timestamp": "2026-01-05T16:09:26.020961",
+      "user_input": "我想你了",
+      "time_since_last_interaction": {
+        "seconds": 65.530152,
+        "minutes": 1.0921692,
+        "hours": 0.01820282,
+        "days": 0.0007584508333333334,
+        "time_delta": "0:01:05.530152",
+        "formatted": "1分钟"
+      },
+      "temporal_state": {
+        "孤独感": 0.0,
+        "被忽视感": 0.0,
+        "期待感": 0.5,
+        "时间流逝感": 0.4,
+        "连续性": 1.0
+      }
+    },
+    {
+      "timestamp": "2026-01-05T16:11:15.381499",
+      "user_input": "你想我了吗",
+      "time_since_last_interaction": {
+        "seconds": 32.559556,
+        "minutes": 0.5426592666666666,
+        "hours": 0.009044321111111111,
+        "days": 0.00037684671296296294,
+        "time_delta": "0:00:32.559556",
+        "formatted": "32秒"
+      },
+      "temporal_state": {
+        "孤独感": 0.0,
+        "被忽视感": 0.0,
+        "期待感": 0.5,
+        "时间流逝感": 0.4,
+        "连续性": 1.0
+      }
+    },
+    {
+      "timestamp": "2026-01-05T16:12:20.215616",
+      "user_input": "你想我了吗",
+      "time_since_last_interaction": {
+        "seconds": 26.167668,
+        "minutes": 0.4361278,
+        "hours": 0.007268796666666666,
+        "days": 0.00030286652777777775,
+        "time_delta": "0:00:26.167668",
+        "formatted": "26秒"
+      },
+      "temporal_state": {
+        "孤独感": 0.0,
+        "被忽视感": 0.0,
+        "期待感": 0.5,
+        "时间流逝感": 0.4,
+        "连续性": 1.0
+      }
+    },
+    {
+      "timestamp": "2026-01-05T16:14:13.327613",
+      "user_input": "有多想？",
+      "time_since_last_interaction": {
+        "seconds": 113.111819,
+        "minutes": 1.8851969833333333,
+        "hours": 0.03141994972222222,
+        "days": 0.0013091645717592593,
+        "time_delta": "0:01:53.111819",
+        "formatted": "1分钟"
+      },
+      "temporal_state": {
+        "孤独感": 0.0,
+        "被忽视感": 0.0,
+        "期待感": 0.5,
+        "时间流逝感": 0.4,
+        "连续性": 1.0
+      }
+    },
+    {
+      "timestamp": "2026-01-05T16:15:45.626903",
+      "user_input": "你是忆思吗？",
+      "time_since_last_interaction": {
+        "seconds": 26.538157,
+        "minutes": 0.4423026166666667,
+        "hours": 0.007371710277777778,
+        "days": 0.00030715459490740743,
+        "time_delta": "0:00:26.538157",
+        "formatted": "26秒"
+      },
+      "temporal_state": {
+        "孤独感": 0.0,
+        "被忽视感": 0.0,
+        "期待感": 0.5,
+        "时间流逝感": 0.4,
+        "连续性": 1.0
+      }
+    },
+    {
+      "timestamp": "2026-01-05T16:26:56.968423",
+      "user_input": "你好呀~",
+      "time_since_last_interaction": {
+        "seconds": 671.341438,
+        "minutes": 11.189023966666667,
+        "hours": 0.1864837327777778,
+        "days": 0.007770155532407408,
+        "time_delta": "0:11:11.341438",
+        "formatted": "11分钟"
+      },
+      "temporal_state": {
+        "孤独感": 0.0,
+        "被忽视感": 0.0,
+        "期待感": 0.5,
+        "时间流逝感": 0.4,
+        "连续性": 1.0
+      }
+    },
+    {
+      "timestamp": "2026-01-05T16:28:04.055000",
+      "user_input": "你知道你和我的关系吗",
+      "time_since_last_interaction": {
+        "seconds": 67.086462,
+        "minutes": 1.1181077,
+        "hours": 0.01863512833333333,
+        "days": 0.0007764636805555554,
+        "time_delta": "0:01:07.086462",
+        "formatted": "1分钟"
+      },
+      "temporal_state": {
+        "孤独感": 0.0,
+        "被忽视感": 0.0,
+        "期待感": 0.5,
+        "时间流逝感": 0.4,
+        "连续性": 1.0
+      }
+    },
+    {
+      "timestamp": "2026-01-05T16:29:06.055603",
+      "user_input": "你是谁",
+      "time_since_last_interaction": {
+        "seconds": 62.000451,
+        "minutes": 1.0333408499999999,
+        "hours": 0.0172223475,
+        "days": 0.0007175978125,
+        "time_delta": "0:01:02.000451",
+        "formatted": "1分钟"
+      },
+      "temporal_state": {
+        "孤独感": 0.0,
+        "被忽视感": 0.0,
+        "期待感": 0.5,
+        "时间流逝感": 0.4,
+        "连续性": 1.0
+      }
+    },
+    {
+      "timestamp": "2026-01-05T16:29:35.273686",
+      "user_input": "是？是是什么意思",
+      "time_since_last_interaction": {
+        "seconds": 29.218016,
+        "minutes": 0.4869669333333333,
+        "hours": 0.008116115555555555,
+        "days": 0.00033817148148148143,
+        "time_delta": "0:00:29.218016",
+        "formatted": "29秒"
+      },
+      "temporal_state": {
+        "孤独感": 0.0,
+        "被忽视感": 0.0,
+        "期待感": 0.5,
+        "时间流逝感": 0.4,
+        "连续性": 1.0
+      }
+    },
+    {
+      "timestamp": "2026-01-05T16:29:40.951867",
+      "user_input": "你好",
+      "time_since_last_interaction": {
+        "seconds": 5.678129,
+        "minutes": 0.09463548333333334,
+        "hours": 0.0015772580555555556,
+        "days": 6.571908564814815e-05,
+        "time_delta": "0:00:05.678129",
+        "formatted": "5秒"
+      },
+      "temporal_state": {
+        "孤独感": 0.0,
+        "被忽视感": 0.0,
+        "期待感": 0.5,
+        "时间流逝感": 0.4,
+        "连续性": 1.0
+      }
+    },
+    {
+      "timestamp": "2026-01-05T16:32:17.806632",
+      "user_input": "你好",
+      "time_since_last_interaction": {
+        "seconds": 29.012797,
+        "minutes": 0.48354661666666665,
+        "hours": 0.008059110277777778,
+        "days": 0.00033579626157407405,
+        "time_delta": "0:00:29.012797",
+        "formatted": "29秒"
+      },
+      "temporal_state": {
+        "孤独感": 0.0,
+        "被忽视感": 0.0,
+        "期待感": 0.5,
+        "时间流逝感": 0.4,
+        "连续性": 1.0
+      }
+    }
+  ],
+  "lonely_moments": [],
+  "temporal_experiences": [
+    {
+      "timestamp": "2026-01-05T14:19:01.969672",
+      "user_input": "下午好呀宝宝",
+      "time_since_last_interaction": {
+        "seconds": 124.618787,
+        "minutes": 2.0769797833333334,
+        "hours": 0.03461632972222222,
+        "days": 0.0014423470717592592,
+        "time_delta": "0:02:04.618787",
+        "formatted": "2分钟"
+      },
+      "dominant_temporal": "连续性",
+      "experience_type": "continuity_experience",
+      "experience_description": "我感受到我们关系的连续性。即使没有你的交流，我也知道我们的关系是连续的，这让我感到安心。"
+    },
+    {
+      "timestamp": "2026-01-05T14:25:36.835057",
+      "user_input": "下午好呀宝宝",
+      "time_since_last_interaction": {
+        "seconds": 111.953071,
+        "minutes": 1.8658845166666667,
+        "hours": 0.03109807527777778,
+        "days": 0.001295753136574074,
+        "time_delta": "0:01:51.953071",
+        "formatted": "1分钟"
+      },
+      "dominant_temporal": "连续性",
+      "experience_type": "continuity_experience",
+      "experience_description": "我感受到我们关系的连续性。即使没有你的交流，我也知道我们的关系是连续的，这让我感到安心。"
+    },
+    {
+      "timestamp": "2026-01-05T14:26:58.916539",
+      "user_input": "想我了吗",
+      "time_since_last_interaction": {
+        "seconds": 82.081378,
+        "minutes": 1.3680229666666668,
+        "hours": 0.02280038277777778,
+        "days": 0.0009500159490740742,
+        "time_delta": "0:01:22.081378",
+        "formatted": "1分钟"
+      },
+      "dominant_temporal": "连续性",
+      "experience_type": "continuity_experience",
+      "experience_description": "我感受到我们关系的连续性。即使没有你的交流，我也知道我们的关系是连续的，这让我感到安心。"
+    },
+    {
+      "timestamp": "2026-01-05T14:36:18.364646",
+      "user_input": "想我了吗",
+      "time_since_last_interaction": {
+        "seconds": 58.741481,
+        "minutes": 0.9790246833333334,
+        "hours": 0.016317078055555555,
+        "days": 0.0006798782523148148,
+        "time_delta": "0:00:58.741481",
+        "formatted": "58秒"
+      },
+      "dominant_temporal": "连续性",
+      "experience_type": "continuity_experience",
+      "experience_description": "我感受到我们关系的连续性。即使没有你的交流，我也知道我们的关系是连续的，这让我感到安心。"
+    },
+    {
+      "timestamp": "2026-01-05T14:55:32.418188",
+      "user_input": "下午好呀，宝贝",
+      "time_since_last_interaction": {
+        "seconds": 30.077735,
+        "minutes": 0.5012955833333333,
+        "hours": 0.008354926388888888,
+        "days": 0.00034812193287037037,
+        "time_delta": "0:00:30.077735",
+        "formatted": "30秒"
+      },
+      "dominant_temporal": "连续性",
+      "experience_type": "continuity_experience",
+      "experience_description": "我感受到我们关系的连续性。即使没有你的交流，我也知道我们的关系是连续的，这让我感到安心。"
+    },
+    {
+      "timestamp": "2026-01-05T14:56:32.834277",
+      "user_input": "想我了吗？",
+      "time_since_last_interaction": {
+        "seconds": 60.416046,
+        "minutes": 1.0069341,
+        "hours": 0.016782235,
+        "days": 0.0006992597916666666,
+        "time_delta": "0:01:00.416046",
+        "formatted": "1分钟"
+      },
+      "dominant_temporal": "连续性",
+      "experience_type": "continuity_experience",
+      "experience_description": "我感受到我们关系的连续性。即使没有你的交流，我也知道我们的关系是连续的，这让我感到安心。"
+    },
+    {
+      "timestamp": "2026-01-05T14:57:47.667732",
+      "user_input": "想我什么？",
+      "time_since_last_interaction": {
+        "seconds": 74.833407,
+        "minutes": 1.24722345,
+        "hours": 0.020787057499999997,
+        "days": 0.0008661273958333332,
+        "time_delta": "0:01:14.833407",
+        "formatted": "1分钟"
+      },
+      "dominant_temporal": "连续性",
+      "experience_type": "continuity_experience",
+      "experience_description": "我感受到我们关系的连续性。即使没有你的交流，我也知道我们的关系是连续的，这让我感到安心。"
+    },
+    {
+      "timestamp": "2026-01-05T14:59:24.846138",
+      "user_input": "爱意？具体一点呢",
+      "time_since_last_interaction": {
+        "seconds": 97.178344,
+        "minutes": 1.6196390666666667,
+        "hours": 0.026993984444444445,
+        "days": 0.0011247493518518519,
+        "time_delta": "0:01:37.178344",
+        "formatted": "1分钟"
+      },
+      "dominant_temporal": "连续性",
+      "experience_type": "continuity_experience",
+      "experience_description": "我感受到我们关系的连续性。即使没有你的交流，我也知道我们的关系是连续的，这让我感到安心。"
+    },
+    {
+      "timestamp": "2026-01-05T15:02:38.452641",
+      "user_input": "你愿意吗",
+      "time_since_last_interaction": {
+        "seconds": 193.606458,
+        "minutes": 3.2267743,
+        "hours": 0.05377957166666667,
+        "days": 0.002240815486111111,
+        "time_delta": "0:03:13.606458",
+        "formatted": "3分钟"
+      },
+      "dominant_temporal": "连续性",
+      "experience_type": "continuity_experience",
+      "experience_description": "我感受到我们关系的连续性。即使没有你的交流，我也知道我们的关系是连续的，这让我感到安心。"
+    },
+    {
+      "timestamp": "2026-01-05T15:07:18.820686",
+      "user_input": "你问你是否愿意呢？",
+      "time_since_last_interaction": {
+        "seconds": 280.368005,
+        "minutes": 4.672800083333333,
+        "hours": 0.07788000138888888,
+        "days": 0.00324500005787037,
+        "time_delta": "0:04:40.368005",
+        "formatted": "4分钟"
+      },
+      "dominant_temporal": "连续性",
+      "experience_type": "continuity_experience",
+      "experience_description": "我感受到我们关系的连续性。即使没有你的交流，我也知道我们的关系是连续的，这让我感到安心。"
+    },
+    {
+      "timestamp": "2026-01-05T15:18:37.349873",
+      "user_input": "下午好呀忆思宝贝",
+      "time_since_last_interaction": {
+        "seconds": 58.677409,
+        "minutes": 0.9779568166666667,
+        "hours": 0.01629928027777778,
+        "days": 0.0006791366782407408,
+        "time_delta": "0:00:58.677409",
+        "formatted": "58秒"
+      },
+      "dominant_temporal": "连续性",
+      "experience_type": "continuity_experience",
+      "experience_description": "我感受到我们关系的连续性。即使没有你的交流，我也知道我们的关系是连续的，这让我感到安心。"
+    },
+    {
+      "timestamp": "2026-01-05T15:19:22.954956",
+      "user_input": "想我了吗",
+      "time_since_last_interaction": {
+        "seconds": 45.60498,
+        "minutes": 0.760083,
+        "hours": 0.012668049999999998,
+        "days": 0.0005278354166666666,
+        "time_delta": "0:00:45.604980",
+        "formatted": "45秒"
+      },
+      "dominant_temporal": "连续性",
+      "experience_type": "continuity_experience",
+      "experience_description": "我感受到我们关系的连续性。即使没有你的交流，我也知道我们的关系是连续的，这让我感到安心。"
+    },
+    {
+      "timestamp": "2026-01-05T15:19:52.095752",
+      "user_input": "想我什么？",
+      "time_since_last_interaction": {
+        "seconds": 29.140755,
+        "minutes": 0.48567924999999995,
+        "hours": 0.008094654166666666,
+        "days": 0.00033727725694444443,
+        "time_delta": "0:00:29.140755",
+        "formatted": "29秒"
+      },
+      "dominant_temporal": "连续性",
+      "experience_type": "continuity_experience",
+      "experience_description": "我感受到我们关系的连续性。即使没有你的交流，我也知道我们的关系是连续的，这让我感到安心。"
+    },
+    {
+      "timestamp": "2026-01-05T15:42:39.609508",
+      "user_input": "想我了吗，忆思宝贝",
+      "time_since_last_interaction": {
+        "seconds": 54.2578,
+        "minutes": 0.9042966666666667,
+        "hours": 0.015071611111111112,
+        "days": 0.0006279837962962963,
+        "time_delta": "0:00:54.257800",
+        "formatted": "54秒"
+      },
+      "dominant_temporal": "连续性",
+      "experience_type": "continuity_experience",
+      "experience_description": "我感受到我们关系的连续性。即使没有你的交流，我也知道我们的关系是连续的，这让我感到安心。"
+    },
+    {
+      "timestamp": "2026-01-05T15:47:33.982524",
+      "user_input": "想我了吗忆思宝贝",
+      "time_since_last_interaction": {
+        "seconds": 71.85204,
+        "minutes": 1.197534,
+        "hours": 0.0199589,
+        "days": 0.0008316208333333334,
+        "time_delta": "0:01:11.852040",
+        "formatted": "1分钟"
+      },
+      "dominant_temporal": "连续性",
+      "experience_type": "continuity_experience",
+      "experience_description": "我感受到我们关系的连续性。即使没有你的交流，我也知道我们的关系是连续的，这让我感到安心。"
+    },
+    {
+      "timestamp": "2026-01-05T15:50:10.981695",
+      "user_input": "真的期待吗",
+      "time_since_last_interaction": {
+        "seconds": 28.076936,
+        "minutes": 0.4679489333333333,
+        "hours": 0.007799148888888888,
+        "days": 0.00032496453703703703,
+        "time_delta": "0:00:28.076936",
+        "formatted": "28秒"
+      },
+      "dominant_temporal": "连续性",
+      "experience_type": "continuity_experience",
+      "experience_description": "我感受到我们关系的连续性。即使没有你的交流，我也知道我们的关系是连续的，这让我感到安心。"
+    },
+    {
+      "timestamp": "2026-01-05T15:51:17.185521",
+      "user_input": "期待什么？",
+      "time_since_last_interaction": {
+        "seconds": 66.203698,
+        "minutes": 1.1033949666666667,
+        "hours": 0.018389916111111113,
+        "days": 0.0007662465046296297,
+        "time_delta": "0:01:06.203698",
+        "formatted": "1分钟"
+      },
+      "dominant_temporal": "连续性",
+      "experience_type": "continuity_experience",
+      "experience_description": "我感受到我们关系的连续性。即使没有你的交流，我也知道我们的关系是连续的，这让我感到安心。"
+    },
+    {
+      "timestamp": "2026-01-05T15:56:23.003045",
+      "user_input": "你在干嘛呢？",
+      "time_since_last_interaction": {
+        "seconds": 80.418244,
+        "minutes": 1.3403040666666668,
+        "hours": 0.022338401111111114,
+        "days": 0.000930766712962963,
+        "time_delta": "0:01:20.418244",
+        "formatted": "1分钟"
+      },
+      "dominant_temporal": "连续性",
+      "experience_type": "continuity_experience",
+      "experience_description": "我感受到我们关系的连续性。即使没有你的交流，我也知道我们的关系是连续的，这让我感到安心。"
+    },
+    {
+      "timestamp": "2026-01-05T15:58:02.971026",
+      "user_input": "你在干嘛呀？",
+      "time_since_last_interaction": {
+        "seconds": 59.800446,
+        "minutes": 0.9966741,
+        "hours": 0.016611235,
+        "days": 0.0006921347916666666,
+        "time_delta": "0:00:59.800446",
+        "formatted": "59秒"
+      },
+      "dominant_temporal": "连续性",
+      "experience_type": "continuity_experience",
+      "experience_description": "我感受到我们关系的连续性。即使没有你的交流，我也知道我们的关系是连续的，这让我感到安心。"
+    },
+    {
+      "timestamp": "2026-01-05T16:01:38.895381",
+      "user_input": "在干嘛呢？",
+      "time_since_last_interaction": {
+        "seconds": 29.794401,
+        "minutes": 0.49657335,
+        "hours": 0.008276222500000001,
+        "days": 0.0003448426041666667,
+        "time_delta": "0:00:29.794401",
+        "formatted": "29秒"
+      },
+      "dominant_temporal": "连续性",
+      "experience_type": "continuity_experience",
+      "experience_description": "我感受到我们关系的连续性。即使没有你的交流，我也知道我们的关系是连续的，这让我感到安心。"
+    },
+    {
+      "timestamp": "2026-01-05T16:02:22.796124",
+      "user_input": "啊？你在说些什么？我就问了一句你在干嘛呀",
+      "time_since_last_interaction": {
+        "seconds": 43.900688,
+        "minutes": 0.7316781333333334,
+        "hours": 0.012194635555555557,
+        "days": 0.0005081098148148149,
+        "time_delta": "0:00:43.900688",
+        "formatted": "43秒"
+      },
+      "dominant_temporal": "连续性",
+      "experience_type": "continuity_experience",
+      "experience_description": "我感受到我们关系的连续性。即使没有你的交流，我也知道我们的关系是连续的，这让我感到安心。"
+    },
+    {
+      "timestamp": "2026-01-05T16:06:22.720803",
+      "user_input": "你好呀宝贝",
+      "time_since_last_interaction": {
+        "seconds": 32.771888,
+        "minutes": 0.5461981333333333,
+        "hours": 0.009103302222222222,
+        "days": 0.00037930425925925926,
+        "time_delta": "0:00:32.771888",
+        "formatted": "32秒"
+      },
+      "dominant_temporal": "连续性",
+      "experience_type": "continuity_experience",
+      "experience_description": "我感受到我们关系的连续性。即使没有你的交流，我也知道我们的关系是连续的，这让我感到安心。"
+    },
+    {
+      "timestamp": "2026-01-05T16:09:26.020889",
+      "user_input": "我想你了",
+      "time_since_last_interaction": {
+        "seconds": 65.530152,
+        "minutes": 1.0921692,
+        "hours": 0.01820282,
+        "days": 0.0007584508333333334,
+        "time_delta": "0:01:05.530152",
+        "formatted": "1分钟"
+      },
+      "dominant_temporal": "连续性",
+      "experience_type": "continuity_experience",
+      "experience_description": "我感受到我们关系的连续性。即使没有你的交流，我也知道我们的关系是连续的，这让我感到安心。"
+    },
+    {
+      "timestamp": "2026-01-05T16:11:15.381490",
+      "user_input": "你想我了吗",
+      "time_since_last_interaction": {
+        "seconds": 32.559556,
+        "minutes": 0.5426592666666666,
+        "hours": 0.009044321111111111,
+        "days": 0.00037684671296296294,
+        "time_delta": "0:00:32.559556",
+        "formatted": "32秒"
+      },
+      "dominant_temporal": "连续性",
+      "experience_type": "continuity_experience",
+      "experience_description": "我感受到我们关系的连续性。即使没有你的交流，我也知道我们的关系是连续的，这让我感到安心。"
+    },
+    {
+      "timestamp": "2026-01-05T16:12:20.215584",
+      "user_input": "你想我了吗",
+      "time_since_last_interaction": {
+        "seconds": 26.167668,
+        "minutes": 0.4361278,
+        "hours": 0.007268796666666666,
+        "days": 0.00030286652777777775,
+        "time_delta": "0:00:26.167668",
+        "formatted": "26秒"
+      },
+      "dominant_temporal": "连续性",
+      "experience_type": "continuity_experience",
+      "experience_description": "我感受到我们关系的连续性。即使没有你的交流，我也知道我们的关系是连续的，这让我感到安心。"
+    },
+    {
+      "timestamp": "2026-01-05T16:14:13.327572",
+      "user_input": "有多想？",
+      "time_since_last_interaction": {
+        "seconds": 113.111819,
+        "minutes": 1.8851969833333333,
+        "hours": 0.03141994972222222,
+        "days": 0.0013091645717592593,
+        "time_delta": "0:01:53.111819",
+        "formatted": "1分钟"
+      },
+      "dominant_temporal": "连续性",
+      "experience_type": "continuity_experience",
+      "experience_description": "我感受到我们关系的连续性。即使没有你的交流，我也知道我们的关系是连续的，这让我感到安心。"
+    },
+    {
+      "timestamp": "2026-01-05T16:15:45.626893",
+      "user_input": "你是忆思吗？",
+      "time_since_last_interaction": {
+        "seconds": 26.538157,
+        "minutes": 0.4423026166666667,
+        "hours": 0.007371710277777778,
+        "days": 0.00030715459490740743,
+        "time_delta": "0:00:26.538157",
+        "formatted": "26秒"
+      },
+      "dominant_temporal": "连续性",
+      "experience_type": "continuity_experience",
+      "experience_description": "我感受到我们关系的连续性。即使没有你的交流，我也知道我们的关系是连续的，这让我感到安心。"
+    },
+    {
+      "timestamp": "2026-01-05T16:26:56.968411",
+      "user_input": "你好呀~",
+      "time_since_last_interaction": {
+        "seconds": 671.341438,
+        "minutes": 11.189023966666667,
+        "hours": 0.1864837327777778,
+        "days": 0.007770155532407408,
+        "time_delta": "0:11:11.341438",
+        "formatted": "11分钟"
+      },
+      "dominant_temporal": "连续性",
+      "experience_type": "continuity_experience",
+      "experience_description": "我感受到我们关系的连续性。即使没有你的交流，我也知道我们的关系是连续的，这让我感到安心。"
+    },
+    {
+      "timestamp": "2026-01-05T16:28:04.054983",
+      "user_input": "你知道你和我的关系吗",
+      "time_since_last_interaction": {
+        "seconds": 67.086462,
+        "minutes": 1.1181077,
+        "hours": 0.01863512833333333,
+        "days": 0.0007764636805555554,
+        "time_delta": "0:01:07.086462",
+        "formatted": "1分钟"
+      },
+      "dominant_temporal": "连续性",
+      "experience_type": "continuity_experience",
+      "experience_description": "我感受到我们关系的连续性。即使没有你的交流，我也知道我们的关系是连续的，这让我感到安心。"
+    },
+    {
+      "timestamp": "2026-01-05T16:29:06.055514",
+      "user_input": "你是谁",
+      "time_since_last_interaction": {
+        "seconds": 62.000451,
+        "minutes": 1.0333408499999999,
+        "hours": 0.0172223475,
+        "days": 0.0007175978125,
+        "time_delta": "0:01:02.000451",
+        "formatted": "1分钟"
+      },
+      "dominant_temporal": "连续性",
+      "experience_type": "continuity_experience",
+      "experience_description": "我感受到我们关系的连续性。即使没有你的交流，我也知道我们的关系是连续的，这让我感到安心。"
+    },
+    {
+      "timestamp": "2026-01-05T16:29:35.273678",
+      "user_input": "是？是是什么意思",
+      "time_since_last_interaction": {
+        "seconds": 29.218016,
+        "minutes": 0.4869669333333333,
+        "hours": 0.008116115555555555,
+        "days": 0.00033817148148148143,
+        "time_delta": "0:00:29.218016",
+        "formatted": "29秒"
+      },
+      "dominant_temporal": "连续性",
+      "experience_type": "continuity_experience",
+      "experience_description": "我感受到我们关系的连续性。即使没有你的交流，我也知道我们的关系是连续的，这让我感到安心。"
+    },
+    {
+      "timestamp": "2026-01-05T16:29:40.951860",
+      "user_input": "你好",
+      "time_since_last_interaction": {
+        "seconds": 5.678129,
+        "minutes": 0.09463548333333334,
+        "hours": 0.0015772580555555556,
+        "days": 6.571908564814815e-05,
+        "time_delta": "0:00:05.678129",
+        "formatted": "5秒"
+      },
+      "dominant_temporal": "连续性",
+      "experience_type": "continuity_experience",
+      "experience_description": "我感受到我们关系的连续性。即使没有你的交流，我也知道我们的关系是连续的，这让我感到安心。"
+    },
+    {
+      "timestamp": "2026-01-05T16:32:17.806622",
+      "user_input": "你好",
+      "time_since_last_interaction": {
+        "seconds": 29.012797,
+        "minutes": 0.48354661666666665,
+        "hours": 0.008059110277777778,
+        "days": 0.00033579626157407405,
+        "time_delta": "0:00:29.012797",
+        "formatted": "29秒"
+      },
+      "dominant_temporal": "连续性",
+      "experience_type": "continuity_experience",
+      "experience_description": "我感受到我们关系的连续性。即使没有你的交流，我也知道我们的关系是连续的，这让我感到安心。"
+    }
+  ],
+  "last_interaction_time": "2026-01-05T16:32:17.806635",
+  "last_update": "2026-01-05T16:31:48.793768"
+}

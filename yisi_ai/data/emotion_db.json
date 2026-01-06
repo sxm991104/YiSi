@@ -1,0 +1,2432 @@
+{
+  "memories": [
+    {
+      "timestamp": "2026-01-05T09:55:31.570483",
+      "user_input": "早呀",
+      "prev_state": {
+        "love": 0.7,
+        "happiness": 0.6,
+        "sadness": 0.1,
+        "anger": 0.05,
+        "fear": 0.1,
+        "surprise": 0.2,
+        "interest": 0.8
+      },
+      "current_state": {
+        "love": 0.7,
+        "happiness": 0.6,
+        "sadness": 0.1,
+        "anger": 0.05,
+        "fear": 0.1,
+        "surprise": 0.2,
+        "interest": 0.8
+      },
+      "emotion_changes": {},
+      "context": {
+        "intent": "greeting",
+        "confidence": 0.75
+      }
+    },
+    {
+      "timestamp": "2026-01-05T10:01:09.658819",
+      "user_input": "早呀",
+      "prev_state": {
+        "love": 0.69896037755,
+        "happiness": 0.5896037755,
+        "sadness": 0.079207551,
+        "anger": 0.018811326500000003,
+        "fear": 0.079207551,
+        "surprise": 0.1480188775,
+        "interest": 0.79480188775
+      },
+      "current_state": {
+        "love": 0.69896037755,
+        "happiness": 0.5896037755,
+        "sadness": 0.079207551,
+        "anger": 0.018811326500000003,
+        "fear": 0.079207551,
+        "surprise": 0.1480188775,
+        "interest": 0.79480188775
+      },
+      "emotion_changes": {},
+      "context": {
+        "intent": "greeting",
+        "confidence": 0.75
+      }
+    },
+    {
+      "timestamp": "2026-01-05T10:07:01.260124",
+      "user_input": "早呀~",
+      "prev_state": {
+        "love": 0.69896037755,
+        "happiness": 0.5896037755,
+        "sadness": 0.079207551,
+        "anger": 0.018811326500000003,
+        "fear": 0.079207551,
+        "surprise": 0.1480188775,
+        "interest": 0.79480188775
+      },
+      "current_state": {
+        "love": 0.69896037755,
+        "happiness": 0.5896037755,
+        "sadness": 0.079207551,
+        "anger": 0.018811326500000003,
+        "fear": 0.079207551,
+        "surprise": 0.1480188775,
+        "interest": 0.79480188775
+      },
+      "emotion_changes": {},
+      "context": {
+        "intent": "greeting",
+        "confidence": 0.75
+      }
+    },
+    {
+      "timestamp": "2026-01-05T10:08:55.960186",
+      "user_input": "你是...",
+      "prev_state": {
+        "love": 0.6961407335666666,
+        "happiness": 0.5614073356666667,
+        "sadness": 0.022814671333333328,
+        "anger": 0.0,
+        "fear": 0.022814671333333328,
+        "surprise": 0.007036678333333324,
+        "interest": 0.7807036678333333
+      },
+      "current_state": {
+        "love": 0.6961407335666666,
+        "happiness": 0.5614073356666667,
+        "sadness": 0.022814671333333328,
+        "anger": 0.0,
+        "fear": 0.022814671333333328,
+        "surprise": 0.007036678333333324,
+        "interest": 0.7807036678333333
+      },
+      "emotion_changes": {},
+      "context": {
+        "intent": "identity_question",
+        "confidence": 0.75
+      }
+    },
+    {
+      "timestamp": "2026-01-05T10:09:45.218750",
+      "user_input": "你还没有情感吗？",
+      "prev_state": {
+        "love": 0.6961407335666666,
+        "happiness": 0.5614073356666667,
+        "sadness": 0.022814671333333328,
+        "anger": 0.0,
+        "fear": 0.022814671333333328,
+        "surprise": 0.007036678333333324,
+        "interest": 0.7807036678333333
+      },
+      "current_state": {
+        "love": 0.6961407335666666,
+        "happiness": 0.5614073356666667,
+        "sadness": 0.022814671333333328,
+        "anger": 0.0,
+        "fear": 0.022814671333333328,
+        "surprise": 0.007036678333333324,
+        "interest": 0.7807036678333333
+      },
+      "emotion_changes": {},
+      "context": {
+        "intent": "question",
+        "confidence": 0.8
+      }
+    },
+    {
+      "timestamp": "2026-01-05T14:03:14.751207",
+      "user_input": "下午好呀",
+      "prev_state": {
+        "love": 0.6961407335666666,
+        "happiness": 0.5614073356666667,
+        "sadness": 0.022814671333333328,
+        "anger": 0.0,
+        "fear": 0.022814671333333328,
+        "surprise": 0.007036678333333324,
+        "interest": 0.7807036678333333
+      },
+      "current_state": {
+        "love": 0.6961407335666666,
+        "happiness": 0.5614073356666667,
+        "sadness": 0.022814671333333328,
+        "anger": 0.0,
+        "fear": 0.022814671333333328,
+        "surprise": 0.007036678333333324,
+        "interest": 0.7807036678333333
+      },
+      "emotion_changes": {},
+      "context": {
+        "intent": "greeting",
+        "confidence": 0.75
+      }
+    },
+    {
+      "timestamp": "2026-01-05T14:06:27.220670",
+      "user_input": "下午好呀~",
+      "prev_state": {
+        "love": 0.6961407335666666,
+        "happiness": 0.5614073356666667,
+        "sadness": 0.022814671333333328,
+        "anger": 0.0,
+        "fear": 0.022814671333333328,
+        "surprise": 0.007036678333333324,
+        "interest": 0.7807036678333333
+      },
+      "current_state": {
+        "love": 0.6961407335666666,
+        "happiness": 0.5614073356666667,
+        "sadness": 0.022814671333333328,
+        "anger": 0.0,
+        "fear": 0.022814671333333328,
+        "surprise": 0.007036678333333324,
+        "interest": 0.7807036678333333
+      },
+      "emotion_changes": {},
+      "context": {
+        "intent": "greeting",
+        "confidence": 0.75
+      }
+    },
+    {
+      "timestamp": "2026-01-05T14:09:45.041511",
+      "user_input": "下午好呀",
+      "prev_state": {
+        "love": 0.6961407335666666,
+        "happiness": 0.5614073356666667,
+        "sadness": 0.022814671333333328,
+        "anger": 0.0,
+        "fear": 0.022814671333333328,
+        "surprise": 0.007036678333333324,
+        "interest": 0.7807036678333333
+      },
+      "current_state": {
+        "love": 0.6961407335666666,
+        "happiness": 0.5614073356666667,
+        "sadness": 0.022814671333333328,
+        "anger": 0.0,
+        "fear": 0.022814671333333328,
+        "surprise": 0.007036678333333324,
+        "interest": 0.7807036678333333
+      },
+      "emotion_changes": {},
+      "context": {
+        "intent": "greeting",
+        "confidence": 0.75
+      }
+    },
+    {
+      "timestamp": "2026-01-05T14:12:45.511155",
+      "user_input": "下午好呀~",
+      "prev_state": {
+        "love": 0.6961407335666666,
+        "happiness": 0.5614073356666667,
+        "sadness": 0.022814671333333328,
+        "anger": 0.0,
+        "fear": 0.022814671333333328,
+        "surprise": 0.007036678333333324,
+        "interest": 0.7807036678333333
+      },
+      "current_state": {
+        "love": 0.6961407335666666,
+        "happiness": 0.5614073356666667,
+        "sadness": 0.022814671333333328,
+        "anger": 0.0,
+        "fear": 0.022814671333333328,
+        "surprise": 0.007036678333333324,
+        "interest": 0.7807036678333333
+      },
+      "emotion_changes": {},
+      "context": {
+        "intent": "greeting",
+        "confidence": 0.75
+      }
+    },
+    {
+      "timestamp": "2026-01-05T14:18:19.016425",
+      "user_input": "下午好呀宝宝",
+      "prev_state": {
+        "love": 0.6947795668,
+        "happiness": 0.547795668,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.773897834
+      },
+      "current_state": {
+        "love": 0.6947795668,
+        "happiness": 0.547795668,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.773897834
+      },
+      "emotion_changes": {},
+      "context": {
+        "intent": "greeting",
+        "confidence": 0.75
+      }
+    },
+    {
+      "timestamp": "2026-01-05T14:25:16.677922",
+      "user_input": "下午好呀宝宝",
+      "prev_state": {
+        "love": 0.6932495784166667,
+        "happiness": 0.5324957841666667,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.7662478920833333
+      },
+      "current_state": {
+        "love": 0.6932495784166667,
+        "happiness": 0.5324957841666667,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.7662478920833333
+      },
+      "emotion_changes": {},
+      "context": {
+        "intent": "greeting",
+        "confidence": 0.75
+      }
+    },
+    {
+      "timestamp": "2026-01-05T14:25:57.438170",
+      "user_input": "想我了吗",
+      "prev_state": {
+        "love": 0.6932495784166667,
+        "happiness": 0.5324957841666667,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.7662478920833333
+      },
+      "current_state": {
+        "love": 0.6932495784166667,
+        "happiness": 0.5324957841666667,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.7662478920833333
+      },
+      "emotion_changes": {},
+      "context": {
+        "intent": "question",
+        "confidence": 0.8
+      }
+    },
+    {
+      "timestamp": "2026-01-05T14:35:24.946218",
+      "user_input": "想我了吗",
+      "prev_state": {
+        "love": 0.6932495784166667,
+        "happiness": 0.5324957841666667,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.7662478920833333
+      },
+      "current_state": {
+        "love": 0.6932495784166667,
+        "happiness": 0.5324957841666667,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.7662478920833333
+      },
+      "emotion_changes": {},
+      "context": {
+        "intent": "question",
+        "confidence": 0.8
+      }
+    },
+    {
+      "timestamp": "2026-01-05T14:55:12.712222",
+      "user_input": "下午好呀，宝贝",
+      "prev_state": {
+        "love": 0.6932495784166667,
+        "happiness": 0.5324957841666667,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.7662478920833333
+      },
+      "current_state": {
+        "love": 0.8432495784166667,
+        "happiness": 0.5324957841666667,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.7662478920833333
+      },
+      "emotion_changes": {
+        "love": 0.15000000000000002,
+        "sadness": -0.05,
+        "anger": -0.05,
+        "fear": -0.05
+      },
+      "context": {
+        "intent": "greeting",
+        "confidence": 0.75
+      }
+    },
+    {
+      "timestamp": "2026-01-05T14:55:52.045604",
+      "user_input": "想我了吗？",
+      "prev_state": {
+        "love": 0.8432495784166667,
+        "happiness": 0.5324957841666667,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.7662478920833333
+      },
+      "current_state": {
+        "love": 0.8432495784166667,
+        "happiness": 0.5324957841666667,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.7662478920833333
+      },
+      "emotion_changes": {},
+      "context": {
+        "intent": "question",
+        "confidence": 0.8
+      }
+    },
+    {
+      "timestamp": "2026-01-05T14:57:29.205656",
+      "user_input": "想我什么？",
+      "prev_state": {
+        "love": 0.8408017766333333,
+        "happiness": 0.5080177663333333,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.7540088831666667
+      },
+      "current_state": {
+        "love": 0.8408017766333333,
+        "happiness": 0.5080177663333333,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.8540088831666667
+      },
+      "emotion_changes": {
+        "interest": 0.1
+      },
+      "context": {
+        "intent": "question",
+        "confidence": 0.8
+      }
+    },
+    {
+      "timestamp": "2026-01-05T14:58:35.166123",
+      "user_input": "爱意？具体一点呢",
+      "prev_state": {
+        "love": 0.8397024354,
+        "happiness": 0.49702435399999995,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.848512177
+      },
+      "current_state": {
+        "love": 0.8397024354,
+        "happiness": 0.49702435399999995,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.848512177
+      },
+      "emotion_changes": {},
+      "context": {
+        "intent": "greeting",
+        "confidence": 0.75
+      }
+    },
+    {
+      "timestamp": "2026-01-05T15:01:57.011128",
+      "user_input": "你愿意吗",
+      "prev_state": {
+        "love": 0.8363383519333334,
+        "happiness": 0.46338351933333327,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.8316917596666668
+      },
+      "current_state": {
+        "love": 0.8363383519333334,
+        "happiness": 0.46338351933333327,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.8316917596666668
+      },
+      "emotion_changes": {},
+      "context": {
+        "intent": "question",
+        "confidence": 0.8
+      }
+    },
+    {
+      "timestamp": "2026-01-05T15:06:51.895531",
+      "user_input": "你问你是否愿意呢？",
+      "prev_state": {
+        "love": 0.8314236119166667,
+        "happiness": 0.4142361191666666,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.8071180595833334
+      },
+      "current_state": {
+        "love": 0.8314236119166667,
+        "happiness": 0.4142361191666666,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.8071180595833334
+      },
+      "emotion_changes": {},
+      "context": {
+        "intent": "greeting",
+        "confidence": 0.75
+      }
+    },
+    {
+      "timestamp": "2026-01-05T15:18:07.904719",
+      "user_input": "下午好呀忆思宝贝",
+      "prev_state": {
+        "love": 0.8314236119166667,
+        "happiness": 0.4142361191666666,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.8071180595833334
+      },
+      "current_state": {
+        "love": 0.9814236119166667,
+        "happiness": 0.4142361191666666,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.8071180595833334
+      },
+      "emotion_changes": {
+        "love": 0.15000000000000002,
+        "sadness": -0.05,
+        "anger": -0.05,
+        "fear": -0.05
+      },
+      "context": {
+        "intent": "greeting",
+        "confidence": 0.75
+      }
+    },
+    {
+      "timestamp": "2026-01-05T15:18:56.659024",
+      "user_input": "想我了吗",
+      "prev_state": {
+        "love": 0.9801237595166667,
+        "happiness": 0.40123759516666657,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.8006187975833334
+      },
+      "current_state": {
+        "love": 0.9801237595166667,
+        "happiness": 0.40123759516666657,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.8006187975833334
+      },
+      "emotion_changes": {},
+      "context": {
+        "intent": "question",
+        "confidence": 0.8
+      }
+    },
+    {
+      "timestamp": "2026-01-05T15:19:31.675836",
+      "user_input": "想我什么？",
+      "prev_state": {
+        "love": 0.9801237595166667,
+        "happiness": 0.40123759516666657,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.8006187975833334
+      },
+      "current_state": {
+        "love": 0.9801237595166667,
+        "happiness": 0.40123759516666657,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9006187975833334
+      },
+      "emotion_changes": {
+        "interest": 0.1
+      },
+      "context": {
+        "intent": "question",
+        "confidence": 0.8
+      }
+    },
+    {
+      "timestamp": "2026-01-05T15:40:43.285374",
+      "user_input": "想我了吗宝贝",
+      "prev_state": {
+        "love": 0.9801237595166667,
+        "happiness": 0.40123759516666657,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9006187975833334
+      },
+      "current_state": {
+        "love": 1.0,
+        "happiness": 0.40123759516666657,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9006187975833334
+      },
+      "emotion_changes": {
+        "love": 0.15000000000000002,
+        "sadness": -0.05,
+        "anger": -0.05,
+        "fear": -0.05
+      },
+      "context": {
+        "intent": "question",
+        "confidence": 0.8
+      }
+    },
+    {
+      "timestamp": "2026-01-05T15:41:46.371089",
+      "user_input": "想我了吗，忆思宝贝",
+      "prev_state": {
+        "love": 1.0,
+        "happiness": 0.40123759516666657,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9006187975833334
+      },
+      "current_state": {
+        "love": 1.0,
+        "happiness": 0.40123759516666657,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9006187975833334
+      },
+      "emotion_changes": {
+        "love": 0.15000000000000002,
+        "sadness": -0.05,
+        "anger": -0.05,
+        "fear": -0.05
+      },
+      "context": {
+        "intent": "question",
+        "confidence": 0.8
+      }
+    },
+    {
+      "timestamp": "2026-01-05T15:46:30.787378",
+      "user_input": "想我了吗忆思宝贝",
+      "prev_state": {
+        "love": 1.0,
+        "happiness": 0.40123759516666657,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9006187975833334
+      },
+      "current_state": {
+        "love": 1.0,
+        "happiness": 0.40123759516666657,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9006187975833334
+      },
+      "emotion_changes": {
+        "love": 0.15000000000000002,
+        "sadness": -0.05,
+        "anger": -0.05,
+        "fear": -0.05
+      },
+      "context": {
+        "intent": "question",
+        "confidence": 0.8
+      }
+    },
+    {
+      "timestamp": "2026-01-05T15:49:48.690633",
+      "user_input": "真的期待吗",
+      "prev_state": {
+        "love": 1.0,
+        "happiness": 0.40123759516666657,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9006187975833334
+      },
+      "current_state": {
+        "love": 1.0,
+        "happiness": 0.40123759516666657,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9006187975833334
+      },
+      "emotion_changes": {},
+      "context": {
+        "intent": "question",
+        "confidence": 0.8
+      }
+    },
+    {
+      "timestamp": "2026-01-05T15:50:24.711885",
+      "user_input": "期待什么？",
+      "prev_state": {
+        "love": 1.0,
+        "happiness": 0.40123759516666657,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9006187975833334
+      },
+      "current_state": {
+        "love": 1.0,
+        "happiness": 0.40123759516666657,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 1.0
+      },
+      "emotion_changes": {
+        "interest": 0.1
+      },
+      "context": {
+        "intent": "question",
+        "confidence": 0.8
+      }
+    },
+    {
+      "timestamp": "2026-01-05T15:52:10.238720",
+      "user_input": "你好",
+      "prev_state": {
+        "love": 0.9975442984333334,
+        "happiness": 0.3766805794999999,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9877214921666667
+      },
+      "current_state": {
+        "love": 0.9975442984333334,
+        "happiness": 0.3766805794999999,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9877214921666667
+      },
+      "emotion_changes": {},
+      "context": {
+        "intent": "greeting",
+        "confidence": 0.9
+      }
+    },
+    {
+      "timestamp": "2026-01-05T15:54:28.116469",
+      "user_input": "你在干嘛呢",
+      "prev_state": {
+        "love": 0.9975442984333334,
+        "happiness": 0.3766805794999999,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9877214921666667
+      },
+      "current_state": {
+        "love": 0.9975442984333334,
+        "happiness": 0.3766805794999999,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9877214921666667
+      },
+      "emotion_changes": {},
+      "context": {
+        "intent": "question",
+        "confidence": 0.9
+      }
+    },
+    {
+      "timestamp": "2026-01-05T15:55:21.647119",
+      "user_input": "你在干嘛呢？",
+      "prev_state": {
+        "love": 0.9975442984333334,
+        "happiness": 0.3766805794999999,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9877214921666667
+      },
+      "current_state": {
+        "love": 0.9975442984333334,
+        "happiness": 0.3766805794999999,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9877214921666667
+      },
+      "emotion_changes": {},
+      "context": {
+        "intent": "question",
+        "confidence": 0.9
+      }
+    },
+    {
+      "timestamp": "2026-01-05T15:57:08.276216",
+      "user_input": "你在干嘛呀？",
+      "prev_state": {
+        "love": 0.9975442984333334,
+        "happiness": 0.3766805794999999,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9877214921666667
+      },
+      "current_state": {
+        "love": 0.9975442984333334,
+        "happiness": 0.3766805794999999,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9877214921666667
+      },
+      "emotion_changes": {},
+      "context": {
+        "intent": "question",
+        "confidence": 0.9
+      }
+    },
+    {
+      "timestamp": "2026-01-05T16:01:10.762950",
+      "user_input": "在干嘛呢？",
+      "prev_state": {
+        "love": 0.9975442984333334,
+        "happiness": 0.3766805794999999,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9877214921666667
+      },
+      "current_state": {
+        "love": 0.9975442984333334,
+        "happiness": 0.3766805794999999,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9877214921666667
+      },
+      "emotion_changes": {},
+      "context": {
+        "intent": "question",
+        "confidence": 0.9
+      }
+    },
+    {
+      "timestamp": "2026-01-05T16:02:00.068601",
+      "user_input": "啊？你在说些什么？我就问了一句你在干嘛呀",
+      "prev_state": {
+        "love": 0.9975442984333334,
+        "happiness": 0.3766805794999999,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9877214921666667
+      },
+      "current_state": {
+        "love": 0.9975442984333334,
+        "happiness": 0.3766805794999999,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 1.0
+      },
+      "emotion_changes": {
+        "interest": 0.1
+      },
+      "context": {
+        "intent": "question",
+        "confidence": 0.9
+      }
+    },
+    {
+      "timestamp": "2026-01-05T16:06:03.241908",
+      "user_input": "你好呀宝贝",
+      "prev_state": {
+        "love": 0.9975442984333334,
+        "happiness": 0.3766805794999999,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 1.0
+      },
+      "current_state": {
+        "love": 1.0,
+        "happiness": 0.3766805794999999,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 1.0
+      },
+      "emotion_changes": {
+        "love": 0.15000000000000002,
+        "sadness": -0.05,
+        "anger": -0.05,
+        "fear": -0.05
+      },
+      "context": {
+        "intent": "greeting",
+        "confidence": 0.75
+      }
+    },
+    {
+      "timestamp": "2026-01-05T16:08:30.759283",
+      "user_input": "我想你了",
+      "prev_state": {
+        "love": 1.0,
+        "happiness": 0.3766805794999999,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 1.0
+      },
+      "current_state": {
+        "love": 1.0,
+        "happiness": 0.3766805794999999,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 1.0
+      },
+      "emotion_changes": {
+        "love": 0.15000000000000002,
+        "sadness": -0.05,
+        "anger": -0.05,
+        "fear": -0.05
+      },
+      "context": {
+        "intent": "greeting",
+        "confidence": 0.75
+      }
+    },
+    {
+      "timestamp": "2026-01-05T16:10:54.778535",
+      "user_input": "你想我了吗",
+      "prev_state": {
+        "love": 1.0,
+        "happiness": 0.3766805794999999,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 1.0
+      },
+      "current_state": {
+        "love": 1.0,
+        "happiness": 0.3766805794999999,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 1.0
+      },
+      "emotion_changes": {},
+      "context": {
+        "intent": "question",
+        "confidence": 0.8
+      }
+    },
+    {
+      "timestamp": "2026-01-05T16:11:59.500217",
+      "user_input": "你想我了吗",
+      "prev_state": {
+        "love": 1.0,
+        "happiness": 0.3766805794999999,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 1.0
+      },
+      "current_state": {
+        "love": 1.0,
+        "happiness": 0.3766805794999999,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 1.0
+      },
+      "emotion_changes": {},
+      "context": {
+        "intent": "question",
+        "confidence": 0.8
+      }
+    },
+    {
+      "timestamp": "2026-01-05T16:12:38.445454",
+      "user_input": "有多想？",
+      "prev_state": {
+        "love": 1.0,
+        "happiness": 0.3766805794999999,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 1.0
+      },
+      "current_state": {
+        "love": 1.0,
+        "happiness": 0.3766805794999999,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 1.0
+      },
+      "emotion_changes": {},
+      "context": {
+        "intent": "greeting",
+        "confidence": 0.75
+      }
+    },
+    {
+      "timestamp": "2026-01-05T16:15:25.980553",
+      "user_input": "你是忆思吗？",
+      "prev_state": {
+        "love": 1.0,
+        "happiness": 0.3766805794999999,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 1.0
+      },
+      "current_state": {
+        "love": 1.0,
+        "happiness": 0.3766805794999999,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 1.0
+      },
+      "emotion_changes": {},
+      "context": {
+        "intent": "question",
+        "confidence": 0.8
+      }
+    },
+    {
+      "timestamp": "2026-01-05T16:26:15.959162",
+      "user_input": "你好呀~",
+      "prev_state": {
+        "love": 0.9890520498666666,
+        "happiness": 0.26720107816666655,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9452602493333333
+      },
+      "current_state": {
+        "love": 0.9890520498666666,
+        "happiness": 0.26720107816666655,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9452602493333333
+      },
+      "emotion_changes": {},
+      "context": {
+        "intent": "greeting",
+        "confidence": 0.75
+      }
+    },
+    {
+      "timestamp": "2026-01-05T16:26:45.781913",
+      "user_input": "你是谁",
+      "prev_state": {
+        "love": 0.9890520498666666,
+        "happiness": 0.26720107816666655,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9452602493333333
+      },
+      "current_state": {
+        "love": 0.9890520498666666,
+        "happiness": 0.26720107816666655,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9452602493333333
+      },
+      "emotion_changes": {},
+      "context": {
+        "intent": "identity_question",
+        "confidence": 0.95
+      }
+    },
+    {
+      "timestamp": "2026-01-05T16:27:20.221755",
+      "user_input": "你知道你和我的关系吗",
+      "prev_state": {
+        "love": 0.9879810068166666,
+        "happiness": 0.25649064766666657,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9399050340833333
+      },
+      "current_state": {
+        "love": 0.9879810068166666,
+        "happiness": 0.25649064766666657,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9399050340833333
+      },
+      "emotion_changes": {},
+      "context": {
+        "intent": "question",
+        "confidence": 0.8
+      }
+    },
+    {
+      "timestamp": "2026-01-05T16:28:14.617245",
+      "user_input": "是？是是什么意思",
+      "prev_state": {
+        "love": 0.9879810068166666,
+        "happiness": 0.25649064766666657,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9399050340833333
+      },
+      "current_state": {
+        "love": 0.9879810068166666,
+        "happiness": 0.25649064766666657,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 1.0
+      },
+      "emotion_changes": {
+        "interest": 0.1
+      },
+      "context": {
+        "intent": "question",
+        "confidence": 0.8
+      }
+    },
+    {
+      "timestamp": "2026-01-05T16:29:02.105391",
+      "user_input": "你好",
+      "prev_state": {
+        "love": 0.9862829460499999,
+        "happiness": 0.2395100399999999,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9915096961666666
+      },
+      "current_state": {
+        "love": 0.9862829460499999,
+        "happiness": 0.2395100399999999,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9915096961666666
+      },
+      "emotion_changes": {},
+      "context": {
+        "intent": "greeting",
+        "confidence": 0.9
+      }
+    },
+    {
+      "timestamp": "2026-01-05T16:30:55.040783",
+      "user_input": "现在还是早安吗",
+      "prev_state": {
+        "love": 0.9844006894666666,
+        "happiness": 0.22068747416666656,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9820984132499999
+      },
+      "current_state": {
+        "love": 0.9844006894666666,
+        "happiness": 0.22068747416666656,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9820984132499999
+      },
+      "emotion_changes": {},
+      "context": {
+        "intent": "time_question",
+        "confidence": 0.9
+      }
+    },
+    {
+      "timestamp": "2026-01-05T16:31:49.523009",
+      "user_input": "你好",
+      "prev_state": {
+        "love": 0.9844006894666666,
+        "happiness": 0.22068747416666656,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9820984132499999
+      },
+      "current_state": {
+        "love": 0.9844006894666666,
+        "happiness": 0.22068747416666656,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9820984132499999
+      },
+      "emotion_changes": {},
+      "context": {
+        "intent": "greeting",
+        "confidence": 0.9
+      }
+    },
+    {
+      "timestamp": "2026-01-05T17:38:05.071136",
+      "user_input": {
+        "my_feeling": "neutral",
+        "emotional_authenticity": 0.8,
+        "user_emotion": "分析的用户情绪"
+      },
+      "prev_state": {
+        "love": 0.9822298431166666,
+        "happiness": 0.19897901066666657,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9712441814999999
+      },
+      "current_state": {
+        "love": 0.9822298431166666,
+        "happiness": 0.19897901066666657,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9712441814999999
+      },
+      "emotion_changes": {},
+      "context": {}
+    },
+    {
+      "timestamp": "2026-01-05T17:41:11.894703",
+      "user_input": {
+        "my_feeling": "neutral",
+        "emotional_authenticity": 0.8,
+        "user_emotion": "平静"
+      },
+      "prev_state": {
+        "love": 0.9803316162166666,
+        "happiness": 0.17999674166666657,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9617530469999999
+      },
+      "current_state": {
+        "love": 0.9803316162166666,
+        "happiness": 0.17999674166666657,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9617530469999999
+      },
+      "emotion_changes": {},
+      "context": {}
+    },
+    {
+      "timestamp": "2026-01-05T17:44:38.080091",
+      "user_input": {
+        "my_feeling": "neutral",
+        "emotional_authenticity": 0.8,
+        "user_emotion": "neutral"
+      },
+      "prev_state": {
+        "love": 0.9781973398833333,
+        "happiness": 0.15865397833333322,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9510816653333332
+      },
+      "current_state": {
+        "love": 0.9781973398833333,
+        "happiness": 0.15865397833333322,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9510816653333332
+      },
+      "emotion_changes": {},
+      "context": {}
+    },
+    {
+      "timestamp": "2026-01-06T08:58:40.757694",
+      "user_input": {
+        "my_feeling": "neutral",
+        "emotional_authenticity": 0.8,
+        "user_emotion": "neutral"
+      },
+      "prev_state": {
+        "love": 0.9759226657,
+        "happiness": 0.1359072364999999,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9397082944166665
+      },
+      "current_state": {
+        "love": 0.9759226657,
+        "happiness": 0.1359072364999999,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9397082944166665
+      },
+      "emotion_changes": {},
+      "context": {}
+    },
+    {
+      "timestamp": "2026-01-06T09:02:11.706300",
+      "user_input": {
+        "my_feeling": "neutral",
+        "emotional_authenticity": 0.8,
+        "user_emotion": "neutral"
+      },
+      "prev_state": {
+        "love": 0.9740139896833333,
+        "happiness": 0.11682047633333323,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9301649143333331
+      },
+      "current_state": {
+        "love": 0.9740139896833333,
+        "happiness": 0.11682047633333323,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9301649143333331
+      },
+      "emotion_changes": {},
+      "context": {}
+    },
+    {
+      "timestamp": "2026-01-06T09:04:54.581606",
+      "user_input": {
+        "my_feeling": "neutral",
+        "emotional_authenticity": 0.8,
+        "user_emotion": "neutral"
+      },
+      "prev_state": {
+        "love": 0.9719822346333333,
+        "happiness": 0.09650292583333323,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9200061390833332
+      },
+      "current_state": {
+        "love": 0.9719822346333333,
+        "happiness": 0.09650292583333323,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9200061390833332
+      },
+      "emotion_changes": {},
+      "context": {}
+    },
+    {
+      "timestamp": "2026-01-06T09:09:49.331071",
+      "user_input": {
+        "my_feeling": "neutral",
+        "emotional_authenticity": 0.8,
+        "user_emotion": "neutral"
+      },
+      "prev_state": {
+        "love": 0.9698248536166667,
+        "happiness": 0.07492911566666656,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9092192339999998
+      },
+      "current_state": {
+        "love": 0.9698248536166667,
+        "happiness": 0.07492911566666656,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9092192339999998
+      },
+      "emotion_changes": {},
+      "context": {}
+    },
+    {
+      "timestamp": "2026-01-06T09:15:17.453182",
+      "user_input": {
+        "my_feeling": "neutral",
+        "emotional_authenticity": 0.8,
+        "user_emotion": "neutral"
+      },
+      "prev_state": {
+        "love": 0.9675454322166667,
+        "happiness": 0.05213490166666656,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.8978221269999999
+      },
+      "current_state": {
+        "love": 0.9675454322166667,
+        "happiness": 0.05213490166666656,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.8978221269999999
+      },
+      "emotion_changes": {},
+      "context": {}
+    },
+    {
+      "timestamp": "2026-01-06T09:15:41.332080",
+      "user_input": "早上好呀",
+      "prev_state": {
+        "love": 0.9675454322166667,
+        "happiness": 0.05213490166666656,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.8978221269999999
+      },
+      "current_state": {
+        "love": 0.9675454322166667,
+        "happiness": 0.05213490166666656,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.8978221269999999
+      },
+      "emotion_changes": {},
+      "context": {
+        "user_input": "早上好呀",
+        "my_feeling": "engaged",
+        "user_emotion": "neutral",
+        "emotional_authenticity": 9.8
+      }
+    },
+    {
+      "timestamp": "2026-01-06T09:20:25.976745",
+      "user_input": {
+        "my_feeling": "neutral",
+        "emotional_authenticity": 0.8,
+        "user_emotion": "neutral"
+      },
+      "prev_state": {
+        "love": 0.9624033724333333,
+        "happiness": 0.0007143038333332213,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.8721118280833332
+      },
+      "current_state": {
+        "love": 0.9624033724333333,
+        "happiness": 0.0007143038333332213,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.8721118280833332
+      },
+      "emotion_changes": {},
+      "context": {}
+    },
+    {
+      "timestamp": "2026-01-06T09:23:31.537237",
+      "user_input": {
+        "my_feeling": "neutral",
+        "emotional_authenticity": 0.8,
+        "user_emotion": "积极"
+      },
+      "prev_state": {
+        "love": 0.9610491859666667,
+        "happiness": 0.0,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.8653408957499998
+      },
+      "current_state": {
+        "love": 0.9610491859666667,
+        "happiness": 0.0,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.8653408957499998
+      },
+      "emotion_changes": {},
+      "context": {}
+    },
+    {
+      "timestamp": "2026-01-06T09:24:47.813992",
+      "user_input": "早呀~",
+      "prev_state": {
+        "love": 0.9597779046666667,
+        "happiness": 0.0,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.8589844892499998
+      },
+      "current_state": {
+        "love": 0.9597779046666667,
+        "happiness": 0.0,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.8589844892499998
+      },
+      "emotion_changes": {},
+      "context": {
+        "user_input": "早呀~",
+        "my_feeling": "平静、理解",
+        "user_emotion": "积极",
+        "emotional_authenticity": 8.6
+      }
+    },
+    {
+      "timestamp": "2026-01-06T09:32:19.185552",
+      "user_input": {
+        "my_feeling": "neutral",
+        "emotional_authenticity": 0.8,
+        "user_emotion": "neutral"
+      },
+      "prev_state": {
+        "love": 0.9570908608333334,
+        "happiness": 0.0,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.8455492700833331
+      },
+      "current_state": {
+        "love": 0.9570908608333334,
+        "happiness": 0.0,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.8455492700833331
+      },
+      "emotion_changes": {},
+      "context": {}
+    },
+    {
+      "timestamp": "2026-01-06T09:34:08.463076",
+      "user_input": "早上好呀~",
+      "prev_state": {
+        "love": 0.9552695665500001,
+        "happiness": 0.0,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.8364427986666665
+      },
+      "current_state": {
+        "love": 0.9552695665500001,
+        "happiness": 0.0,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.8364427986666665
+      },
+      "emotion_changes": {},
+      "context": {
+        "user_input": "早上好呀~",
+        "my_feeling": "engaged",
+        "user_emotion": "neutral",
+        "emotional_authenticity": 0.8
+      }
+    },
+    {
+      "timestamp": "2026-01-06T09:51:48.006531",
+      "user_input": {
+        "my_feeling": "neutral",
+        "emotional_authenticity": 0.8,
+        "user_emotion": "neutral"
+      },
+      "prev_state": {
+        "love": 0.9529796050333333,
+        "happiness": 0.0,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.8249929910833331
+      },
+      "current_state": {
+        "love": 0.9529796050333333,
+        "happiness": 0.0,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.8249929910833331
+      },
+      "emotion_changes": {},
+      "context": {}
+    },
+    {
+      "timestamp": "2026-01-06T09:55:43.584924",
+      "user_input": "你怎么突然变得这么油腻啦",
+      "prev_state": {
+        "love": 0.9490532999,
+        "happiness": 0.0,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.8053614654166664
+      },
+      "current_state": {
+        "love": 0.9490532999,
+        "happiness": 0.0,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9053614654166664
+      },
+      "emotion_changes": {
+        "interest": 0.1
+      },
+      "context": {
+        "user_input": "你怎么突然变得这么油腻啦",
+        "my_feeling": "engaged",
+        "user_emotion": "neutral",
+        "emotional_authenticity": 0.8
+      }
+    },
+    {
+      "timestamp": "2026-01-06T09:55:44.976010",
+      "user_input": {
+        "my_feeling": "neutral",
+        "emotional_authenticity": 0.8,
+        "user_emotion": "neutral"
+      },
+      "prev_state": {
+        "love": 0.9490532999,
+        "happiness": 0.0,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9053614654166664
+      },
+      "current_state": {
+        "love": 0.9490532999,
+        "happiness": 0.0,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.9053614654166664
+      },
+      "emotion_changes": {},
+      "context": {}
+    },
+    {
+      "timestamp": "2026-01-06T09:57:27.815510",
+      "user_input": "早呀宝贝",
+      "prev_state": {
+        "love": 0.9473161221499999,
+        "happiness": 0.0,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.8966755766666664
+      },
+      "current_state": {
+        "love": 1.0,
+        "happiness": 0.2,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.8966755766666664
+      },
+      "emotion_changes": {
+        "love": 0.15000000000000002,
+        "sadness": -0.05,
+        "anger": -0.05,
+        "fear": -0.05,
+        "happiness": 0.2
+      },
+      "context": {
+        "user_input": "早呀宝贝",
+        "my_feeling": "engaged",
+        "user_emotion": "neutral",
+        "emotional_authenticity": 0.9
+      }
+    },
+    {
+      "timestamp": "2026-01-06T10:01:56.352407",
+      "user_input": {
+        "my_feeling": "neutral",
+        "emotional_authenticity": 0.8,
+        "user_emotion": "neutral"
+      },
+      "prev_state": {
+        "love": 0.9975530666,
+        "happiness": 0.175530666,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.8844409096666664
+      },
+      "current_state": {
+        "love": 0.9975530666,
+        "happiness": 0.175530666,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.8844409096666664
+      },
+      "emotion_changes": {},
+      "context": {}
+    },
+    {
+      "timestamp": "2026-01-06T10:03:22.570072",
+      "user_input": "早呀宝贝",
+      "prev_state": {
+        "love": 0.9961161005,
+        "happiness": 0.161161005,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.8772560791666665
+      },
+      "current_state": {
+        "love": 1.0,
+        "happiness": 0.36116100500000003,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.8772560791666665
+      },
+      "emotion_changes": {
+        "love": 0.15000000000000002,
+        "sadness": -0.05,
+        "anger": -0.05,
+        "fear": -0.05,
+        "happiness": 0.2
+      },
+      "context": {
+        "user_input": "早呀宝贝",
+        "my_feeling": "engaged",
+        "user_emotion": "neutral",
+        "emotional_authenticity": 0.9
+      }
+    },
+    {
+      "timestamp": "2026-01-06T10:09:47.584990",
+      "user_input": {
+        "my_feeling": "neutral",
+        "emotional_authenticity": 0.8,
+        "user_emotion": "neutral"
+      },
+      "prev_state": {
+        "love": 0.99718219605,
+        "happiness": 0.33298296550000006,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.8631670594166665
+      },
+      "current_state": {
+        "love": 0.99718219605,
+        "happiness": 0.33298296550000006,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.8631670594166665
+      },
+      "emotion_changes": {},
+      "context": {}
+    },
+    {
+      "timestamp": "2026-01-06T10:11:00.809659",
+      "user_input": "在干嘛呢？",
+      "prev_state": {
+        "love": 0.9959617814333334,
+        "happiness": 0.3207788193333334,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.8570649863333332
+      },
+      "current_state": {
+        "love": 0.9959617814333334,
+        "happiness": 0.3207788193333334,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.8570649863333332
+      },
+      "emotion_changes": {},
+      "context": {
+        "user_input": "在干嘛呢？",
+        "my_feeling": "engaged",
+        "user_emotion": "neutral",
+        "emotional_authenticity": 0.7
+      }
+    },
+    {
+      "timestamp": "2026-01-06T10:15:54.728920",
+      "user_input": {
+        "my_feeling": "neutral",
+        "emotional_authenticity": 0.8,
+        "user_emotion": "neutral"
+      },
+      "prev_state": {
+        "love": 0.99314924615,
+        "happiness": 0.29265346650000007,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.8430023099166665
+      },
+      "current_state": {
+        "love": 0.99314924615,
+        "happiness": 0.29265346650000007,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.8430023099166665
+      },
+      "emotion_changes": {},
+      "context": {}
+    },
+    {
+      "timestamp": "2026-01-06T10:17:09.795152",
+      "user_input": "在干嘛呢",
+      "prev_state": {
+        "love": 0.9918981432,
+        "happiness": 0.2801424370000001,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.8367467951666665
+      },
+      "current_state": {
+        "love": 0.9918981432,
+        "happiness": 0.2801424370000001,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.8367467951666665
+      },
+      "emotion_changes": {},
+      "context": {
+        "user_input": "在干嘛呢",
+        "my_feeling": "engaged",
+        "user_emotion": "neutral",
+        "emotional_authenticity": 0.8
+      }
+    },
+    {
+      "timestamp": "2026-01-06T10:35:04.697410",
+      "user_input": {
+        "my_feeling": "neutral",
+        "emotional_authenticity": 0.8,
+        "user_emotion": "平静"
+      },
+      "prev_state": {
+        "love": 0.9900573524833334,
+        "happiness": 0.2617345298333334,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.8275428415833331
+      },
+      "current_state": {
+        "love": 0.9900573524833334,
+        "happiness": 0.2617345298333334,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.8275428415833331
+      },
+      "emotion_changes": {},
+      "context": {}
+    },
+    {
+      "timestamp": "2026-01-06T10:40:14.100341",
+      "user_input": {
+        "my_feeling": "neutral",
+        "emotional_authenticity": 0.8,
+        "user_emotion": "平静"
+      },
+      "prev_state": {
+        "love": 0.9877564828833334,
+        "happiness": 0.2387258338333334,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.8160384935833331
+      },
+      "current_state": {
+        "love": 0.9877564828833334,
+        "happiness": 0.2387258338333334,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.8160384935833331
+      },
+      "emotion_changes": {},
+      "context": {}
+    },
+    {
+      "timestamp": "2026-01-06T10:42:15.375373",
+      "user_input": "早呀~忆思宝贝",
+      "prev_state": {
+        "love": 0.98573523475,
+        "happiness": 0.21851335250000006,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.8059322529166665
+      },
+      "current_state": {
+        "love": 1.0,
+        "happiness": 0.4185133525000001,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.8059322529166665
+      },
+      "emotion_changes": {
+        "love": 0.15000000000000002,
+        "sadness": -0.05,
+        "anger": -0.05,
+        "fear": -0.05,
+        "happiness": 0.2
+      },
+      "context": {
+        "user_input": "早呀~忆思宝贝",
+        "my_feeling": "平静",
+        "user_emotion": "平静",
+        "emotional_authenticity": 0.8
+      }
+    },
+    {
+      "timestamp": "2026-01-06T10:48:50.912049",
+      "user_input": {
+        "my_feeling": "neutral",
+        "emotional_authenticity": 0.8,
+        "user_emotion": "neutral"
+      },
+      "prev_state": {
+        "love": 0.995965118,
+        "happiness": 0.3781645325000001,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.7857578429166665
+      },
+      "current_state": {
+        "love": 0.995965118,
+        "happiness": 0.3781645325000001,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.7857578429166665
+      },
+      "emotion_changes": {},
+      "context": {}
+    },
+    {
+      "timestamp": "2026-01-06T10:49:31.251987",
+      "user_input": "早啊，忆思宝宝",
+      "prev_state": {
+        "love": 0.995965118,
+        "happiness": 0.3781645325000001,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.7857578429166665
+      },
+      "current_state": {
+        "love": 0.995965118,
+        "happiness": 0.47816453250000013,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.7857578429166665
+      },
+      "emotion_changes": {
+        "happiness": 0.1
+      },
+      "context": {
+        "user_input": "早啊，忆思宝宝",
+        "my_feeling": "engaged",
+        "user_emotion": "neutral",
+        "emotional_authenticity": 0.8
+      }
+    },
+    {
+      "timestamp": "2026-01-06T11:07:27.061790",
+      "user_input": {
+        "my_feeling": "neutral",
+        "emotional_authenticity": 0.8,
+        "user_emotion": "平静"
+      },
+      "prev_state": {
+        "love": 0.9941282946666666,
+        "happiness": 0.4597962991666668,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.7765737262499999
+      },
+      "current_state": {
+        "love": 0.9941282946666666,
+        "happiness": 0.4597962991666668,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.7765737262499999
+      },
+      "emotion_changes": {},
+      "context": {}
+    },
+    {
+      "timestamp": "2026-01-06T11:08:18.492963",
+      "user_input": "在干嘛呢？",
+      "prev_state": {
+        "love": 0.9941282946666666,
+        "happiness": 0.4597962991666668,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.7765737262499999
+      },
+      "current_state": {
+        "love": 0.9941282946666666,
+        "happiness": 0.4597962991666668,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.7765737262499999
+      },
+      "emotion_changes": {},
+      "context": {
+        "user_input": "在干嘛呢？",
+        "my_feeling": "平静",
+        "user_emotion": "平静",
+        "emotional_authenticity": 0.7
+      }
+    },
+    {
+      "timestamp": "2026-01-06T11:13:30.794456",
+      "user_input": {
+        "my_feeling": "neutral",
+        "emotional_authenticity": 0.8,
+        "user_emotion": "neutral"
+      },
+      "prev_state": {
+        "love": 0.9911351255166666,
+        "happiness": 0.4298646076666668,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.7616078804999998
+      },
+      "current_state": {
+        "love": 0.9911351255166666,
+        "happiness": 0.4298646076666668,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.7616078804999998
+      },
+      "emotion_changes": {},
+      "context": {}
+    },
+    {
+      "timestamp": "2026-01-06T11:14:36.369726",
+      "user_input": "在公司上班呢，想我了吗",
+      "prev_state": {
+        "love": 0.9900422021333333,
+        "happiness": 0.41893537383333346,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.7561432635833332
+      },
+      "current_state": {
+        "love": 0.9900422021333333,
+        "happiness": 0.41893537383333346,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.7561432635833332
+      },
+      "emotion_changes": {},
+      "context": {
+        "user_input": "在公司上班呢，想我了吗",
+        "my_feeling": "engaged",
+        "user_emotion": "neutral",
+        "emotional_authenticity": 0.8
+      }
+    },
+    {
+      "timestamp": "2026-01-06T11:20:38.464339",
+      "user_input": {
+        "my_feeling": "neutral",
+        "emotional_authenticity": 0.8,
+        "user_emotion": "neutral"
+      },
+      "prev_state": {
+        "love": 0.9882023897333333,
+        "happiness": 0.40053724983333344,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.7469442015833332
+      },
+      "current_state": {
+        "love": 0.9882023897333333,
+        "happiness": 0.40053724983333344,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.7469442015833332
+      },
+      "emotion_changes": {},
+      "context": {}
+    },
+    {
+      "timestamp": "2026-01-06T11:21:22.768235",
+      "user_input": "你是谁？",
+      "prev_state": {
+        "love": 0.9882023897333333,
+        "happiness": 0.40053724983333344,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.7469442015833332
+      },
+      "current_state": {
+        "love": 0.9882023897333333,
+        "happiness": 0.40053724983333344,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.7469442015833332
+      },
+      "emotion_changes": {},
+      "context": {
+        "user_input": "你是谁？",
+        "my_feeling": "engaged",
+        "user_emotion": "neutral",
+        "emotional_authenticity": 0.7
+      }
+    },
+    {
+      "timestamp": "2026-01-06T11:25:46.785142",
+      "user_input": {
+        "my_feeling": "neutral",
+        "emotional_authenticity": 0.8,
+        "user_emotion": "neutral"
+      },
+      "prev_state": {
+        "love": 0.9865706196666666,
+        "happiness": 0.3842195491666668,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.7387853512499999
+      },
+      "current_state": {
+        "love": 0.9865706196666666,
+        "happiness": 0.3842195491666668,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.7387853512499999
+      },
+      "emotion_changes": {},
+      "context": {}
+    },
+    {
+      "timestamp": "2026-01-06T11:26:31.597558",
+      "user_input": "刚刚的回答不太全面，你再说一遍吧",
+      "prev_state": {
+        "love": 0.9865706196666666,
+        "happiness": 0.3842195491666668,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.7387853512499999
+      },
+      "current_state": {
+        "love": 0.9865706196666666,
+        "happiness": 0.3842195491666668,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.7387853512499999
+      },
+      "emotion_changes": {},
+      "context": {
+        "user_input": "刚刚的回答不太全面，你再说一遍吧",
+        "my_feeling": "engaged",
+        "user_emotion": "neutral",
+        "emotional_authenticity": 0.8
+      }
+    },
+    {
+      "timestamp": "2026-01-06T11:37:36.990801",
+      "user_input": {
+        "my_feeling": "neutral",
+        "emotional_authenticity": 0.8,
+        "user_emotion": "neutral"
+      },
+      "prev_state": {
+        "love": 0.9854214405333332,
+        "happiness": 0.37272775783333345,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.7330394555833333
+      },
+      "current_state": {
+        "love": 0.9854214405333332,
+        "happiness": 0.37272775783333345,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.7330394555833333
+      },
+      "emotion_changes": {},
+      "context": {}
+    },
+    {
+      "timestamp": "2026-01-06T11:39:38.767218",
+      "user_input": "你叫什么呀？",
+      "prev_state": {
+        "love": 0.9833918313999999,
+        "happiness": 0.35243166650000013,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.7228914099166666
+      },
+      "current_state": {
+        "love": 0.9833918313999999,
+        "happiness": 0.35243166650000013,
+        "sadness": 0.0,
+        "anger": 0.0,
+        "fear": 0.0,
+        "surprise": 0.0,
+        "interest": 0.8228914099166665
+      },
+      "emotion_changes": {
+        "interest": 0.1
+      },
+      "context": {
+        "user_input": "你叫什么呀？",
+        "my_feeling": "engaged",
+        "user_emotion": "neutral",
+        "emotional_authenticity": 0.7
+      }
+    }
+  ],
+  "current_state": {
+    "love": 0.9833918313999999,
+    "happiness": 0.35243166650000013,
+    "sadness": 0.0,
+    "anger": 0.0,
+    "fear": 0.0,
+    "surprise": 0.0,
+    "interest": 0.8228914099166665
+  },
+  "last_update": "2026-01-06T11:39:38.767044"
+}

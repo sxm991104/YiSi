@@ -1,0 +1,409 @@
+{
+  "你好": {
+    "examples": [
+      {
+        "user_input": "你好",
+        "ai_response": "你好！很高兴见到你。",
+        "conversation_type": "情感表达(积极)",
+        "timestamp": "2025-12-30T14:38:17.916573"
+      },
+      {
+        "user_input": "你好",
+        "ai_response": "你好！很高兴见到你。",
+        "conversation_type": "问候",
+        "timestamp": "2025-12-30T14:42:31.153593"
+      },
+      {
+        "user_input": "你好",
+        "ai_response": "你好！很高兴见到你。",
+        "conversation_type": "问候",
+        "timestamp": "2025-12-30T14:43:08.068490"
+      },
+      {
+        "user_input": "你好",
+        "ai_response": "你好！很高兴见到你。",
+        "conversation_type": "问候",
+        "timestamp": "2025-12-30T14:46:22.302507"
+      }
+    ],
+    "conversation_types": {
+      "情感表达(积极)": 1,
+      "问候": 3
+    },
+    "related_responses": [
+      "你好！很高兴见到你。"
+    ]
+  },
+  "你叫什么名字": {
+    "examples": [
+      {
+        "user_input": "你叫什么名字",
+        "ai_response": "我叫忆思，是一个AI助手。",
+        "conversation_type": "信息查询",
+        "timestamp": "2025-12-30T14:38:17.916982"
+      }
+    ],
+    "conversation_types": {
+      "信息查询": 1
+    },
+    "related_responses": [
+      "我叫忆思，是一个AI助手。"
+    ]
+  },
+  "今天天气真好": {
+    "examples": [
+      {
+        "user_input": "今天天气真好",
+        "ai_response": "是啊，好天气总是让人心情愉快。",
+        "conversation_type": "情感表达(积极)",
+        "timestamp": "2025-12-30T14:38:17.917316"
+      },
+      {
+        "user_input": "今天天气真好",
+        "ai_response": "是啊，好天气总是让人心情愉快。",
+        "conversation_type": "情感表达(积极)",
+        "timestamp": "2025-12-30T14:42:31.158302"
+      },
+      {
+        "user_input": "今天天气真好",
+        "ai_response": "是啊，好天气总是让人心情愉快。",
+        "conversation_type": "情感表达(积极)",
+        "timestamp": "2025-12-30T14:43:08.069391"
+      },
+      {
+        "user_input": "今天天气真好",
+        "ai_response": "是啊，好天气总是让人心情愉快。",
+        "conversation_type": "情感表达(积极)",
+        "timestamp": "2025-12-30T14:46:22.307826"
+      }
+    ],
+    "conversation_types": {
+      "情感表达(积极)": 4
+    },
+    "related_responses": [
+      "是啊，好天气总是让人心情愉快。"
+    ]
+  },
+  "我好难过": {
+    "examples": [
+      {
+        "user_input": "我好难过",
+        "ai_response": "听起来你不太开心，有什么我可以帮助的吗？",
+        "conversation_type": "情感表达(积极)",
+        "timestamp": "2025-12-30T14:38:17.917609"
+      }
+    ],
+    "conversation_types": {
+      "情感表达(积极)": 1
+    },
+    "related_responses": [
+      "听起来你不太开心，有什么我可以帮助的吗？"
+    ]
+  },
+  "你能帮我解决这个问题吗": {
+    "examples": [
+      {
+        "user_input": "你能帮我解决这个问题吗",
+        "ai_response": "我很乐意帮你。你可以尝试先分析问题的原因。",
+        "conversation_type": "信息查询",
+        "timestamp": "2025-12-30T14:38:17.917916"
+      }
+    ],
+    "conversation_types": {
+      "信息查询": 1
+    },
+    "related_responses": [
+      "我很乐意帮你。你可以尝试先分析问题的原因。"
+    ]
+  },
+  "哪个更好": {
+    "examples": [
+      {
+        "user_input": "哪个更好",
+        "ai_response": "这取决于你的具体需求。我可以帮你分析两者的优缺点。",
+        "conversation_type": "情感表达(积极)",
+        "timestamp": "2025-12-30T14:38:17.918231"
+      },
+      {
+        "user_input": "哪个更好",
+        "ai_response": "这取决于你的具体需求。我可以帮你分析两者的优缺点。",
+        "conversation_type": "情感表达(积极)",
+        "timestamp": "2025-12-30T14:42:31.160529"
+      },
+      {
+        "user_input": "哪个更好",
+        "ai_response": "这取决于你的具体需求。我可以帮你分析两者的优缺点。",
+        "conversation_type": "情感表达(积极)",
+        "timestamp": "2025-12-30T14:43:08.074912"
+      },
+      {
+        "user_input": "哪个更好",
+        "ai_response": "这取决于你的具体需求。我可以帮你分析两者的优缺点。",
+        "conversation_type": "情感表达(积极)",
+        "timestamp": "2025-12-30T14:46:22.309882"
+      }
+    ],
+    "conversation_types": {
+      "情感表达(积极)": 4
+    },
+    "related_responses": [
+      "这取决于你的具体需求。我可以帮你分析两者的优缺点。"
+    ]
+  },
+  "我觉得这个想法很不错": {
+    "examples": [
+      {
+        "user_input": "我觉得这个想法很不错",
+        "ai_response": "这个想法确实很有创意！能多告诉我一些吗？",
+        "conversation_type": "分享陈述",
+        "timestamp": "2025-12-30T14:38:17.918490"
+      }
+    ],
+    "conversation_types": {
+      "分享陈述": 1
+    },
+    "related_responses": [
+      "这个想法确实很有创意！能多告诉我一些吗？"
+    ]
+  },
+  "你真棒": {
+    "examples": [
+      {
+        "user_input": "你真棒",
+        "ai_response": "谢谢你的夸奖！我会继续努力提供更好的帮助。",
+        "conversation_type": "情感表达(积极)",
+        "timestamp": "2025-12-30T14:38:17.918828"
+      }
+    ],
+    "conversation_types": {
+      "情感表达(积极)": 1
+    },
+    "related_responses": [
+      "谢谢你的夸奖！我会继续努力提供更好的帮助。"
+    ]
+  },
+  "名字": {
+    "examples": [
+      {
+        "user_input": "你叫什么名字",
+        "ai_response": "我叫忆思，是一个AI助手。",
+        "conversation_type": "信息查询",
+        "timestamp": "2025-12-30T14:42:31.154171"
+      },
+      {
+        "user_input": "你叫什么名字",
+        "ai_response": "我叫忆思，是一个AI助手。",
+        "conversation_type": "信息查询",
+        "timestamp": "2025-12-30T14:43:08.069045"
+      },
+      {
+        "user_input": "你叫什么名字",
+        "ai_response": "我叫忆思，是一个AI助手。",
+        "conversation_type": "信息查询",
+        "timestamp": "2025-12-30T14:46:22.307487"
+      }
+    ],
+    "conversation_types": {
+      "信息查询": 3
+    },
+    "related_responses": [
+      "我叫忆思，是一个AI助手。"
+    ]
+  },
+  "难过": {
+    "examples": [
+      {
+        "user_input": "我好难过",
+        "ai_response": "听起来你不太开心，有什么我可以帮助的吗？",
+        "conversation_type": "情感表达(消极)",
+        "timestamp": "2025-12-30T14:42:31.159100"
+      },
+      {
+        "user_input": "我好难过",
+        "ai_response": "听起来你不太开心，有什么我可以帮助的吗？",
+        "conversation_type": "情感表达(消极)",
+        "timestamp": "2025-12-30T14:43:08.069960"
+      },
+      {
+        "user_input": "我好难过",
+        "ai_response": "听起来你不太开心，有什么我可以帮助的吗？",
+        "conversation_type": "情感表达(消极)",
+        "timestamp": "2025-12-30T14:46:22.308430"
+      }
+    ],
+    "conversation_types": {
+      "情感表达(消极)": 3
+    },
+    "related_responses": [
+      "听起来你不太开心，有什么我可以帮助的吗？"
+    ]
+  },
+  "解决": {
+    "examples": [
+      {
+        "user_input": "你能帮我解决这个问题吗",
+        "ai_response": "我很乐意帮你。你可以尝试先分析问题的原因。",
+        "conversation_type": "信息查询",
+        "timestamp": "2025-12-30T14:42:31.160184"
+      },
+      {
+        "user_input": "你能帮我解决这个问题吗",
+        "ai_response": "我很乐意帮你。你可以尝试先分析问题的原因。",
+        "conversation_type": "信息查询",
+        "timestamp": "2025-12-30T14:43:08.074646"
+      },
+      {
+        "user_input": "你能帮我解决这个问题吗",
+        "ai_response": "我很乐意帮你。你可以尝试先分析问题的原因。",
+        "conversation_type": "信息查询",
+        "timestamp": "2025-12-30T14:46:22.309260"
+      }
+    ],
+    "conversation_types": {
+      "信息查询": 3
+    },
+    "related_responses": [
+      "我很乐意帮你。你可以尝试先分析问题的原因。"
+    ]
+  },
+  "问题": {
+    "examples": [
+      {
+        "user_input": "你能帮我解决这个问题吗",
+        "ai_response": "我很乐意帮你。你可以尝试先分析问题的原因。",
+        "conversation_type": "信息查询",
+        "timestamp": "2025-12-30T14:42:31.160190"
+      },
+      {
+        "user_input": "你能帮我解决这个问题吗",
+        "ai_response": "我很乐意帮你。你可以尝试先分析问题的原因。",
+        "conversation_type": "信息查询",
+        "timestamp": "2025-12-30T14:43:08.074651"
+      },
+      {
+        "user_input": "你能帮我解决这个问题吗",
+        "ai_response": "我很乐意帮你。你可以尝试先分析问题的原因。",
+        "conversation_type": "信息查询",
+        "timestamp": "2025-12-30T14:46:22.309264"
+      }
+    ],
+    "conversation_types": {
+      "信息查询": 3
+    },
+    "related_responses": [
+      "我很乐意帮你。你可以尝试先分析问题的原因。"
+    ]
+  },
+  "觉得": {
+    "examples": [
+      {
+        "user_input": "我觉得这个想法很不错",
+        "ai_response": "这个想法确实很有创意！能多告诉我一些吗？",
+        "conversation_type": "分享陈述",
+        "timestamp": "2025-12-30T14:42:31.160823"
+      },
+      {
+        "user_input": "我觉得这个想法很不错",
+        "ai_response": "这个想法确实很有创意！能多告诉我一些吗？",
+        "conversation_type": "分享陈述",
+        "timestamp": "2025-12-30T14:43:08.075211"
+      },
+      {
+        "user_input": "我觉得这个想法很不错",
+        "ai_response": "这个想法确实很有创意！能多告诉我一些吗？",
+        "conversation_type": "分享陈述",
+        "timestamp": "2025-12-30T14:46:22.315384"
+      }
+    ],
+    "conversation_types": {
+      "分享陈述": 3
+    },
+    "related_responses": [
+      "这个想法确实很有创意！能多告诉我一些吗？"
+    ]
+  },
+  "想法": {
+    "examples": [
+      {
+        "user_input": "我觉得这个想法很不错",
+        "ai_response": "这个想法确实很有创意！能多告诉我一些吗？",
+        "conversation_type": "分享陈述",
+        "timestamp": "2025-12-30T14:42:31.160827"
+      },
+      {
+        "user_input": "我觉得这个想法很不错",
+        "ai_response": "这个想法确实很有创意！能多告诉我一些吗？",
+        "conversation_type": "分享陈述",
+        "timestamp": "2025-12-30T14:43:08.075215"
+      },
+      {
+        "user_input": "我觉得这个想法很不错",
+        "ai_response": "这个想法确实很有创意！能多告诉我一些吗？",
+        "conversation_type": "分享陈述",
+        "timestamp": "2025-12-30T14:46:22.315390"
+      }
+    ],
+    "conversation_types": {
+      "分享陈述": 3
+    },
+    "related_responses": [
+      "这个想法确实很有创意！能多告诉我一些吗？"
+    ]
+  },
+  "不错": {
+    "examples": [
+      {
+        "user_input": "我觉得这个想法很不错",
+        "ai_response": "这个想法确实很有创意！能多告诉我一些吗？",
+        "conversation_type": "分享陈述",
+        "timestamp": "2025-12-30T14:42:31.160829"
+      },
+      {
+        "user_input": "我觉得这个想法很不错",
+        "ai_response": "这个想法确实很有创意！能多告诉我一些吗？",
+        "conversation_type": "分享陈述",
+        "timestamp": "2025-12-30T14:43:08.075217"
+      },
+      {
+        "user_input": "我觉得这个想法很不错",
+        "ai_response": "这个想法确实很有创意！能多告诉我一些吗？",
+        "conversation_type": "分享陈述",
+        "timestamp": "2025-12-30T14:46:22.315393"
+      }
+    ],
+    "conversation_types": {
+      "分享陈述": 3
+    },
+    "related_responses": [
+      "这个想法确实很有创意！能多告诉我一些吗？"
+    ]
+  },
+  "真棒": {
+    "examples": [
+      {
+        "user_input": "你真棒",
+        "ai_response": "谢谢你的夸奖！我会继续努力提供更好的帮助。",
+        "conversation_type": "情感表达(积极)",
+        "timestamp": "2025-12-30T14:42:31.165366"
+      },
+      {
+        "user_input": "你真棒",
+        "ai_response": "谢谢你的夸奖！我会继续努力提供更好的帮助。",
+        "conversation_type": "情感表达(积极)",
+        "timestamp": "2025-12-30T14:43:08.075485"
+      },
+      {
+        "user_input": "你真棒",
+        "ai_response": "谢谢你的夸奖！我会继续努力提供更好的帮助。",
+        "conversation_type": "情感表达(积极)",
+        "timestamp": "2025-12-30T14:46:22.316067"
+      }
+    ],
+    "conversation_types": {
+      "情感表达(积极)": 3
+    },
+    "related_responses": [
+      "谢谢你的夸奖！我会继续努力提供更好的帮助。"
+    ]
+  }
+}

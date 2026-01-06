@@ -1,0 +1,23 @@
+# 忆思AI所需依赖包
+
+# 基础依赖
+requests>=2.25.1
+numpy>=1.19.5
+beautifulsoup4>=4.9.3
+
+# NLP相关
+jieba>=0.42.1
+scikit-learn>=1.0.2
+sentence-transformers>=2.2.2
+
+# 时间处理
+python-dateutil>=2.8.1
+
+# 配置文件处理
+pyyaml>=5.4.1
+
+# 可选依赖（根据需要安装）
+# matplotlib>=3.3.4  # 数据可视化
+# pandas>=1.1.5      # 数据处理
+# torch>=1.8.0       # 深度学习框架
+# transformers>=4.5.0 # 预训练模型
