@@ -12,6 +12,7 @@ sentence-transformers>=2.2.2
 
 # 时间处理
 python-dateutil>=2.8.1
+lunarcalendar>=2.0.0  # 农历计算，用于计算春节等农历节日
 
 # 配置文件处理
 pyyaml>=5.4.1

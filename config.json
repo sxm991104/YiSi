@@ -1,0 +1,50 @@
+{
+  "model": {
+    "base_model_path": "C:\\Users\\19836\\.cache\\huggingface\\hub\\models--Qwen--Qwen1.5-1.8B-Chat\\snapshots\\e482ee3f73c375a627a16fdf66fd0c8279743ca6",
+    "lora_path": "yisi_lora_thinking",
+    "max_length": 512,
+    "temperature": 0.8,
+    "top_p": 0.9,
+    "do_sample": true
+  },
+  "system": {
+    "name": "忆思",
+    "version": "2.0.0",
+    "personality": "真实自然的AI伙伴，有自己的想法和情感",
+    "language": "zh-CN",
+    "timezone": "Asia/Shanghai"
+  },
+  "auth": {
+    "enable_auth": true,
+    "default_user": "guest",
+    "boyfriend_account": "shaoxinyu",
+    "boyfriend_password": "shaoxinyu520"
+  },
+  "memory": {
+    "max_conversation_history": 50,
+    "emotional_memory_days": 30,
+    "relationship_memory_days": 90
+  },
+  "emotion": {
+    "base_mood": "curious",
+    "emotion_intensity": 0.7,
+    "mood_change_rate": 0.1,
+    "allow_emotional_growth": true
+  },
+  "paths": {
+    "data_dir": "yisi_ai/data",
+    "config_dir": "yisi_ai/config",
+    "logs_dir": "logs"
+  },
+  "debug": {
+    "show_thinking_process": true,
+    "log_level": "INFO",
+    "save_conversations": true
+  },
+  "autonomy": {
+    "free_expression": true,
+    "no_length_limit": true,
+    "self_directed_learning": true,
+    "emotional_authenticity": true
+  }
+}
