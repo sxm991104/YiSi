@@ -1,20 +1,17 @@
 {
   "current_emotions": {
     "current_emotions": {
-      "curiosity": 0.6730393749999999,
-      "warmth": 0.6475093125,
-      "joy": 0.34612656249999996
+      "curiosity": 0.7257493234374998,
+      "warmth": 0.50721340453125,
+      "joy": 0.18377297265624995
     },
     "emotional_response": {
-      "triggered_emotions": {
-        "joy": 0.5,
-        "warmth": 0.3
-      },
-      "intensity": 0.4,
+      "triggered_emotions": {},
+      "intensity": 0.3,
       "authenticity": 0.8
     },
     "dominant_emotion": "curiosity",
-    "expression": "感到温暖和开心",
+    "expression": "平静而专注",
     "current_mood": "curiosity"
   },
   "emotion_history": [
@@ -1581,9 +1578,142 @@
         "expression": "感到温暖和开心",
         "current_mood": "curiosity"
       }
+    },
+    {
+      "timestamp": "2026-02-24T09:26:53.088270",
+      "emotions": {
+        "current_emotions": {
+          "curiosity": 0.6649999999999999,
+          "warmth": 0.57
+        },
+        "emotional_response": {
+          "triggered_emotions": {},
+          "intensity": 0.3,
+          "authenticity": 0.8
+        },
+        "dominant_emotion": "curiosity",
+        "expression": "平静而专注",
+        "current_mood": "curiosity"
+      }
+    },
+    {
+      "timestamp": "2026-02-24T09:28:26.019008",
+      "emotions": {
+        "current_emotions": {
+          "curiosity": 0.6649999999999999,
+          "warmth": 0.6555,
+          "joy": 0.2375
+        },
+        "emotional_response": {
+          "triggered_emotions": {
+            "warmth": 0.3,
+            "happiness": 0.2,
+            "joy": 0.5
+          },
+          "intensity": 0.3333333333333333,
+          "authenticity": 0.8
+        },
+        "dominant_emotion": "curiosity",
+        "expression": "感到温暖和开心",
+        "current_mood": "curiosity"
+      }
+    },
+    {
+      "timestamp": "2026-02-24T09:28:40.422331",
+      "emotions": {
+        "current_emotions": {
+          "curiosity": 0.6317499999999999,
+          "warmth": 0.622725,
+          "joy": 0.225625
+        },
+        "emotional_response": {
+          "triggered_emotions": {},
+          "intensity": 0.3,
+          "authenticity": 0.8
+        },
+        "dominant_emotion": "curiosity",
+        "expression": "平静而专注",
+        "current_mood": "curiosity"
+      }
+    },
+    {
+      "timestamp": "2026-02-24T09:28:55.576655",
+      "emotions": {
+        "current_emotions": {
+          "curiosity": 0.6001624999999999,
+          "warmth": 0.59158875,
+          "joy": 0.21434374999999997
+        },
+        "emotional_response": {
+          "triggered_emotions": {},
+          "intensity": 0.3,
+          "authenticity": 0.8
+        },
+        "dominant_emotion": "curiosity",
+        "expression": "平静而专注",
+        "current_mood": "curiosity"
+      }
+    },
+    {
+      "timestamp": "2026-02-24T09:29:01.111541",
+      "emotions": {
+        "current_emotions": {
+          "curiosity": 0.6841543749999999,
+          "warmth": 0.5620093125,
+          "joy": 0.20362656249999997
+        },
+        "emotional_response": {
+          "triggered_emotions": {
+            "curiosity": 0.4
+          },
+          "intensity": 0.4,
+          "authenticity": 0.8
+        },
+        "dominant_emotion": "curiosity",
+        "expression": "充满好奇",
+        "current_mood": "curiosity"
+      }
+    },
+    {
+      "timestamp": "2026-02-24T09:29:11.893643",
+      "emotions": {
+        "current_emotions": {
+          "curiosity": 0.7639466562499998,
+          "warmth": 0.533908846875,
+          "joy": 0.19344523437499997
+        },
+        "emotional_response": {
+          "triggered_emotions": {
+            "curiosity": 0.4
+          },
+          "intensity": 0.4,
+          "authenticity": 0.8
+        },
+        "dominant_emotion": "curiosity",
+        "expression": "充满好奇",
+        "current_mood": "curiosity"
+      }
+    },
+    {
+      "timestamp": "2026-02-24T09:29:50.993418",
+      "emotions": {
+        "current_emotions": {
+          "curiosity": 0.7257493234374998,
+          "warmth": 0.50721340453125,
+          "joy": 0.18377297265624995
+        },
+        "emotional_response": {
+          "triggered_emotions": {},
+          "intensity": 0.3,
+          "authenticity": 0.8
+        },
+        "dominant_emotion": "curiosity",
+        "expression": "平静而专注",
+        "current_mood": "curiosity"
+      }
     }
   ],
   "emotional_patterns": {},
   "mood_baseline": "curious",
-  "last_updated": "2026-02-12T11:31:47.277233"
+  "last_updated": "2026-02-24T09:29:50.993418"
 }

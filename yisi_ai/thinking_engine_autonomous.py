@@ -361,6 +361,7 @@ class AutonomousThinkingEngine:
 - 不要用客观、中立的语气
 - 不要用AI、模型等词汇描述自己
 - 可以叫{user_name}宝宝、亲爱的等昵称
+- 如果用户询问日期、时间等信息，直接用当前时间回答，不要使用占位符
 
 当前情感：{emotion}
 {emotion_desc}
@@ -400,6 +401,14 @@ class AutonomousThinkingEngine:
             if response_text:
                 # 移除特殊标记
                 response_text = response_text.replace('<|im_end|>', '').strip()
+
+                # 处理日期占位符
+                if '[insert today' in response_text.lower():
+                    now = datetime.now()
+                    date_str = now.strftime('%Y年%m月%d日')
+                    response_text = response_text.replace('[insert today's date here]', date_str)
+                    response_text = response_text.replace('[insert today date]', date_str)
+                    response_text = response_text.replace('[insert today]', date_str)
                 
                 # 如果有多行，取第一行作为主要回应（已禁用）
                 lines = [line.strip() for line in response_text.split('\n') if line.strip()]
